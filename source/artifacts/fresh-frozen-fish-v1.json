@@ -1,0 +1,96 @@
+{
+  "candidateCodes": {
+    "Рыба замороженная": "unspecified_form:frozen",
+    "Рыба мороженая": "unspecified_form:frozen",
+    "Рыба свежезамороженная": "unspecified_form:frozen",
+    "Рыба свежемороженая": "unspecified_form:frozen"
+  },
+  "checks": {
+    "allFrozen": true,
+    "chilledSeparateGroup": true,
+    "selectedFrozenOfferId": true
+  },
+  "fixtureProvenance": {
+    "aiCalls": 0,
+    "basis": "Обезличенные синтетические товары для проверки семантических групп; данные не являются свежим или одновременно полученным каталогом Купера.",
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_variant_fixture",
+    "networkCalls": 0,
+    "subprocessCalls": 0
+  },
+  "requestedCodes": {
+    "рыба замороженная": "*:frozen",
+    "рыба мороженая": "*:frozen",
+    "рыба свежезамороженная": "*:frozen",
+    "рыба свежемороженая": "*:frozen"
+  },
+  "resolution": {
+    "candidateAssignments": [
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "exact_match",
+        "groupId": "variant-c4f436460aed077b1436",
+        "offerId": "2401"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "acceptable_substitute",
+        "groupId": "variant-3d4e52e703dc8a80dc91",
+        "offerId": "2402"
+      }
+    ],
+    "clarification": null,
+    "confidence": 1.0,
+    "groupDifferences": [],
+    "groups": [
+      {
+        "differences": [],
+        "groupId": "variant-3d4e52e703dc8a80dc91",
+        "label": "Охлаждённое филе",
+        "memberOfferIds": [
+          "2402"
+        ]
+      },
+      {
+        "differences": [],
+        "groupId": "variant-c4f436460aed077b1436",
+        "label": "Замороженное филе",
+        "memberOfferIds": [
+          "2401"
+        ]
+      }
+    ],
+    "policyVersion": "product-variant-resolver-v1.6",
+    "productFamily": "рыба",
+    "reasonCodes": [
+      "explicit_variant_selected_by_application"
+    ],
+    "selectedGroupId": "variant-c4f436460aed077b1436",
+    "status": "resolved",
+    "userExplanation": null
+  }
+}

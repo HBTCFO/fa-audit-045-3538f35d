@@ -1,0 +1,8 @@
+repository_present=false
+baseline_commit=NOT_AVAILABLE
+baseline_tag=NOT_AVAILABLE
+current_branch=NOT_AVAILABLE
+current_commit=NOT_AVAILABLE
+future_annotated_tag=NOT_CREATED
+remote_or_push_performed=false
+reason=release directories are source snapshots, not Git worktrees

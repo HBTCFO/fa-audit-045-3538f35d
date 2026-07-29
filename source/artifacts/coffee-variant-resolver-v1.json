@@ -1,0 +1,288 @@
+{
+  "checks": {
+    "allOfferIdsPreserved": true,
+    "pricesAbsentFromSemanticInput": true,
+    "promptStored": false,
+    "providerResponseStored": false,
+    "stableGroupIdsComputedByApplication": true
+  },
+  "fixtureKey": "coffee",
+  "fixtureProvenance": {
+    "aiCalls": 0,
+    "basis": "Обезличенные синтетические товары для проверки семантических групп; данные не являются свежим или одновременно полученным каталогом Купера.",
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_variant_fixture",
+    "networkCalls": 0,
+    "subprocessCalls": 0
+  },
+  "resolution": {
+    "candidateAssignments": [
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "exact_match",
+        "groupId": "variant-4a72adf364ff77e9c938",
+        "offerId": "2301"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "exact_match",
+        "groupId": "variant-263bf2800b0ea65a4d36",
+        "offerId": "2302"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "exact_match",
+        "groupId": "variant-758e4b459e760b3b28a9",
+        "offerId": "2303"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "exact_match",
+        "groupId": "variant-3b51e32011c0ff9ecf3a",
+        "offerId": "2304"
+      }
+    ],
+    "clarification": {
+      "options": [
+        {
+          "chooseBestValue": false,
+          "groupIds": [
+            "variant-263bf2800b0ea65a4d36"
+          ],
+          "label": "Молотый"
+        },
+        {
+          "chooseBestValue": false,
+          "groupIds": [
+            "variant-3b51e32011c0ff9ecf3a"
+          ],
+          "label": "В капсулах"
+        },
+        {
+          "chooseBestValue": false,
+          "groupIds": [
+            "variant-4a72adf364ff77e9c938"
+          ],
+          "label": "Растворимый"
+        },
+        {
+          "chooseBestValue": false,
+          "groupIds": [
+            "variant-758e4b459e760b3b28a9"
+          ],
+          "label": "В зёрнах"
+        },
+        {
+          "chooseBestValue": true,
+          "groupIds": [],
+          "label": "Неважно — выберите выгоднее"
+        }
+      ],
+      "question": "Какой вариант вам нужен?"
+    },
+    "confidence": 0.5,
+    "groupDifferences": [],
+    "groups": [
+      {
+        "differences": [],
+        "groupId": "variant-263bf2800b0ea65a4d36",
+        "label": "Молотый",
+        "memberOfferIds": [
+          "2302"
+        ]
+      },
+      {
+        "differences": [],
+        "groupId": "variant-3b51e32011c0ff9ecf3a",
+        "label": "В капсулах",
+        "memberOfferIds": [
+          "2304"
+        ]
+      },
+      {
+        "differences": [],
+        "groupId": "variant-4a72adf364ff77e9c938",
+        "label": "Растворимый",
+        "memberOfferIds": [
+          "2301"
+        ]
+      },
+      {
+        "differences": [],
+        "groupId": "variant-758e4b459e760b3b28a9",
+        "label": "В зёрнах",
+        "memberOfferIds": [
+          "2303"
+        ]
+      }
+    ],
+    "policyVersion": "product-variant-resolver-v1.6",
+    "productFamily": "кофе",
+    "reasonCodes": [
+      "provider_status_requires_clarification"
+    ],
+    "selectedGroupId": null,
+    "status": "clarification_required",
+    "userExplanation": null
+  },
+  "semanticInput": {
+    "candidates": [
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "exact_match",
+        "name": "Кофе растворимый сублимированный 95 г",
+        "normalizedQuantity": {
+          "quantity": 0.095,
+          "unit": "kilogram"
+        },
+        "offerId": "2301",
+        "volumeFromNameRaw": "95 г",
+        "volumeRaw": "95 г"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "exact_match",
+        "name": "Кофе молотый для турки 200 г",
+        "normalizedQuantity": {
+          "quantity": 0.2,
+          "unit": "kilogram"
+        },
+        "offerId": "2302",
+        "volumeFromNameRaw": "200 г",
+        "volumeRaw": "200 г"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "exact_match",
+        "name": "Кофе в зёрнах средней обжарки 250 г",
+        "normalizedQuantity": {
+          "quantity": 0.25,
+          "unit": "kilogram"
+        },
+        "offerId": "2303",
+        "volumeFromNameRaw": "250 г",
+        "volumeRaw": "250 г"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "exact_match",
+        "name": "Кофе в капсулах 10 шт",
+        "normalizedQuantity": {
+          "quantity": 10,
+          "unit": "item"
+        },
+        "offerId": "2304",
+        "volumeFromNameRaw": "10 шт",
+        "volumeRaw": "10 шт"
+      }
+    ],
+    "shoppingIntent": {
+      "clarificationNeeded": true,
+      "clarificationQuestion": "Какой кофе вам нужен?",
+      "explicitAttributes": [],
+      "interpretationConfidence": 0.98,
+      "originalQuery": "кофе",
+      "preferences": [],
+      "productType": "кофе",
+      "requestedQuantity": null,
+      "safetyConstraints": [],
+      "substitutionPolicy": "unspecified"
+    }
+  }
+}

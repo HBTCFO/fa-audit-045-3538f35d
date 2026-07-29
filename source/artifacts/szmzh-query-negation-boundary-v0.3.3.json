@@ -1,0 +1,291 @@
+{
+  "checks": {
+    "allNegationsForbidden": true
+  },
+  "controlCases": [
+    {
+      "caseId": "permitted",
+      "state": "permitted"
+    },
+    {
+      "caseId": "required",
+      "state": "required"
+    },
+    {
+      "caseId": "question",
+      "state": "clarification_required"
+    },
+    {
+      "caseId": "unspecified",
+      "state": "unspecified"
+    }
+  ],
+  "negationCases": [
+    {
+      "caseId": "forbidden-01-01",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-01-02",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-01-03",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-01-04",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-02-01",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-02-02",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-02-03",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-02-04",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-03-01",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-03-02",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-03-03",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-03-04",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-04-01",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-04-02",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-04-03",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-04-04",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-05-01",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-05-02",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-05-03",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-05-04",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-06-01",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-06-02",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-06-03",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-06-04",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-07-01",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-07-02",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-07-03",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-07-04",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-08-01",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-08-02",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-08-03",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-08-04",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-09-01",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-09-02",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-09-03",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-09-04",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-10-01",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-10-02",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-10-03",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-10-04",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-11-01",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-11-02",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-11-03",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-11-04",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-12-01",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-12-02",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-12-03",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-12-04",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-13-01",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-13-02",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-13-03",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-13-04",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-14-01",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-14-02",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-14-03",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-14-04",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-15-01",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-15-02",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-15-03",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-15-04",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-16-01",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-16-02",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-16-03",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "forbidden-16-04",
+      "state": "forbidden"
+    }
+  ],
+  "provenance": {
+    "browserCalls": 0,
+    "catalogNetworkCalls": 0,
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_regression",
+    "liveJobs": 0,
+    "networkCalls": 0,
+    "realProviderCalls": 0
+  },
+  "schemaVersion": "foodagent-szmzh-query-boundary-v0.3.3"
+}

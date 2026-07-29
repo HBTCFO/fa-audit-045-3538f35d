@@ -1,0 +1,83 @@
+{
+  "checks": {
+    "consumerWarningPresent": true,
+    "externalPwaContractUnchanged": true,
+    "materialDifferencePresent": true,
+    "providerSentinelAbsent": true,
+    "safePrimarySelected": true,
+    "unsafeSubstituteRequiresConsent": true
+  },
+  "confirmedSubstitute": {
+    "catalogCalls": 2,
+    "direct": {
+      "consentRequiredLines": [],
+      "primaryOfferId": "3301",
+      "primaryPackagePriceRub": 70,
+      "schemaVersion": "foodagent-pwa-basket-plan-v1.1",
+      "substitutions": [
+        {
+          "consentRequired": true,
+          "consumerWarnings": [
+            "СЗМЖ: продукт содержит заменитель молочного жира."
+          ],
+          "materialDifferences": [
+            "содержит заменитель молочного жира (СЗМЖ)"
+          ],
+          "offerId": "3302",
+          "packagePriceRub": 50
+        }
+      ],
+      "unresolvedReasons": []
+    },
+    "fakeProviderCalls": 2,
+    "reverse": {
+      "consentRequiredLines": [],
+      "primaryOfferId": "3301",
+      "primaryPackagePriceRub": 70,
+      "schemaVersion": "foodagent-pwa-basket-plan-v1.1",
+      "substitutions": [
+        {
+          "consentRequired": true,
+          "consumerWarnings": [
+            "СЗМЖ: продукт содержит заменитель молочного жира."
+          ],
+          "materialDifferences": [
+            "содержит заменитель молочного жира (СЗМЖ)"
+          ],
+          "offerId": "3302",
+          "packagePriceRub": 50
+        }
+      ],
+      "unresolvedReasons": []
+    },
+    "sameResultForSourceOrder": true
+  },
+  "provenance": {
+    "browserCalls": 0,
+    "catalogNetworkCalls": 0,
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_regression",
+    "liveJobs": 0,
+    "networkCalls": 0,
+    "realProviderCalls": 0
+  },
+  "schemaVersion": "foodagent-milk-fat-substitute-disclosure-v0.3.3",
+  "suspiciousMarker": {
+    "catalogCalls": 1,
+    "fakeProviderCalls": 1,
+    "result": {
+      "consentRequiredLines": [],
+      "primaryOfferId": "3301",
+      "primaryPackagePriceRub": 70,
+      "schemaVersion": "foodagent-pwa-basket-plan-v1.1",
+      "substitutions": [],
+      "unresolvedReasons": []
+    },
+    "silentUnsafePrimary": false
+  },
+  "verifiedSignals": {
+    "negativePhrase": "none",
+    "positivePhrase": "contains",
+    "suspiciousMarker": "suspected"
+  }
+}

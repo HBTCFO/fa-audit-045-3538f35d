@@ -1,0 +1,16 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.codex/
+data/
+*.pyc
+.DS_Store
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+*.log
+*.zip
+.env
+.env.local

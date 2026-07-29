@@ -1,0 +1,65 @@
+{
+  "checks": {
+    "explicitGroundSelected": true,
+    "explicitPickledHasNoFreshSubstitution": true,
+    "fishFilletExcludesWholeSubstitution": true,
+    "genericCoffeeClarificationRequired": true,
+    "genericCucumberClarificationRequired": true,
+    "unknownFamilyFailsClosed": true
+  },
+  "fixtureProvenance": {
+    "aiCalls": 0,
+    "basis": "Обезличенные синтетические товары для проверки семантических групп; данные не являются свежим или одновременно полученным каталогом Купера.",
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_variant_fixture",
+    "networkCalls": 0,
+    "subprocessCalls": 0
+  },
+  "pwaProjection": {
+    "schemaVersion": "foodagent-pwa-basket-plan-v1.1",
+    "selectedLineCount": 0,
+    "unresolvedLineCount": 1
+  },
+  "scenarios": [
+    {
+      "key": "cucumber",
+      "request": "огурцы",
+      "selectedOfferId": null,
+      "status": "clarification_required",
+      "substitutionOfferIds": []
+    },
+    {
+      "key": "cucumber-pickled",
+      "request": "огурцы маринованные",
+      "selectedOfferId": "2202",
+      "status": "resolved",
+      "substitutionOfferIds": []
+    },
+    {
+      "key": "coffee",
+      "request": "кофе",
+      "selectedOfferId": null,
+      "status": "clarification_required",
+      "substitutionOfferIds": []
+    },
+    {
+      "key": "coffee-ground",
+      "request": "кофе молотый",
+      "selectedOfferId": "2302",
+      "status": "resolved",
+      "substitutionOfferIds": []
+    },
+    {
+      "key": "fish-fillet-chilled",
+      "request": "рыба филе охлаждённая",
+      "selectedOfferId": "2401",
+      "status": "resolved",
+      "substitutionOfferIds": []
+    }
+  ],
+  "unknownFamily": {
+    "selectedOfferId": null,
+    "status": "no_suitable_group",
+    "substitutionOfferIds": []
+  }
+}

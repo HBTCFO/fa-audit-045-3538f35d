@@ -1,0 +1,8 @@
+[project]
+name = "foodagent-local-backend"
+version = "0.4.5"
+requires-python = ">=3.13"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

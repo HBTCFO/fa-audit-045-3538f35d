@@ -1,0 +1,32 @@
+{
+  "checks": {
+    "chooseBestOptionCount": 1,
+    "currentPlanHasUnresolvedLine": true,
+    "intentAndProposalAgree": true,
+    "jobApiCanContinueClarification": true,
+    "ordinaryOptionLabelsUnique": true,
+    "pwaV11CarriesClarification": false,
+    "questionNormalizedAndMatched": true,
+    "technicalTermsAbsent": true
+  },
+  "clarification": {
+    "optionLabels": [
+      "Молотый",
+      "В капсулах",
+      "Растворимый",
+      "В зёрнах"
+    ],
+    "question": "Какой вариант вам нужен?"
+  },
+  "currentLimitation": "Уточнение живёт только в job API; итоговый PWA-план v1.1 по-прежнему не содержит вопрос или внутренние группы.",
+  "fixtureProvenance": {
+    "aiCalls": 0,
+    "basis": "Обезличенные синтетические товары для проверки семантических групп; данные не являются свежим или одновременно полученным каталогом Купера.",
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_variant_fixture",
+    "networkCalls": 0,
+    "subprocessCalls": 0
+  },
+  "request": "кофе",
+  "status": "clarification_required"
+}

@@ -1,0 +1,207 @@
+{
+  "schemaVersion": "foodagent-pwa-basket-plan-v1.1",
+  "planId": "plan-24b7308319de5e450161ac88",
+  "generatedAt": "2026-07-23T09:46:54Z",
+  "freshness": {
+    "oldestCatalogFetchedAt": "2026-07-23T00:00:00Z",
+    "newestCatalogFetchedAt": "2026-07-23T09:41:36Z",
+    "generatedAt": "2026-07-23T09:46:54Z"
+  },
+  "store": {
+    "storeId": "6659",
+    "retailerSlug": "magnit_express",
+    "displayName": "Магнит Экспресс",
+    "storefrontUrl": "https://web.kuper.ru/magnit_express?sid=6659",
+    "cartUrl": "https://web.kuper.ru/cart?sid=6659"
+  },
+  "summary": {
+    "selectedLineCount": 3,
+    "unresolvedLineCount": 0,
+    "consentRequiredLineCount": 0,
+    "totalPackages": 3,
+    "productSubtotalRub": 251.89
+  },
+  "items": [
+    {
+      "lineId": "line-1",
+      "originalText": "молоко 2,5%",
+      "offerId": "1899800733",
+      "sku": "15294886",
+      "name": "Молоко пастеризованное «Простоквашино» 2,5% БЗМЖ охлажденное 930 мл",
+      "displayQuantity": "930 мл",
+      "requestedPackages": 1,
+      "packagePriceRub": 79.89,
+      "lineTotalRub": 79.89,
+      "imageUrl": "https://imgproxy.kuper.ru/imgproxy/width-auto/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1Mjk0ODg2L29yaWdpbmFsLzEvMjAyNi0wNy0wMSUyMDEzJTNBMjklM0EzMy45OTMxNTQlMkIwMCUzQTAwLzE1Mjk0ODg2XzEuanBn",
+      "productUrl": "https://web.kuper.ru/product/moloko-pasterizovannoe-prostokvashino-2-5-bzmzh-ohlazhdennoe-930-ml-6d35e67?sid=6659",
+      "matchedAttributes": [
+        "молоко",
+        "жирность 2,5%"
+      ],
+      "selectionReasonCodes": [
+        "exact_semantic_match",
+        "best_comparable_unit_price"
+      ],
+      "consumerWarnings": [],
+      "consentRequired": false,
+      "originalPriceRub": 79.89,
+      "discountAmountRub": 0,
+      "discountPercent": 0,
+      "computedUnitPriceRub": 85.9,
+      "computedUnitBasis": "liter",
+      "unitPriceAvailable": true,
+      "available": true,
+      "catalogFetchedAt": "2026-07-23T00:00:00Z",
+      "economicallyUsefulSubstitutions": [
+        {
+          "offerId": "1000317089",
+          "sku": "15089602",
+          "name": "Молоко 2,5% Молочный луг СЗМЖ 1 л",
+          "displayQuantity": "1 л",
+          "packagePriceRub": 71.99,
+          "originalPriceRub": 71.99,
+          "discountAmountRub": 0,
+          "discountPercent": 0,
+          "computedUnitPriceRub": 71.99,
+          "computedUnitBasis": "liter",
+          "packagePriceDeltaRub": -7.9,
+          "unitPriceDeltaRub": -13.91,
+          "unitPriceBasis": "liter",
+          "referenceQuantityCostDeltaRub": -13.22,
+          "referenceQuantity": 0.95,
+          "materialDifferences": [
+            "содержит заменитель молочного жира"
+          ],
+          "consumerWarnings": [
+            "СЗМЖ: продукт содержит заменитель молочного жира."
+          ],
+          "consentRequired": true,
+          "imageUrl": "https://imgproxy.kuper.ru/imgproxy/width-auto/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE1MDg5NjAyL29yaWdpbmFsLzEvMjAyMi0xMC0xOVQxMCUzQTQ5JTNBMjYuNjM1MDAwJTJCMDAlM0EwMC8xNTA4OTYwMl8xLmpwZw==",
+          "productUrl": "https://web.kuper.ru/product/moloko-2-5-molochnyy-lug-szmzh-1-l-36c00f1?sid=6659"
+        }
+      ],
+      "economicallyUsefulSubstitutionCount": 1,
+      "otherAcceptableSubstitutionCount": 4
+    },
+    {
+      "lineId": "line-2",
+      "originalText": "Сосиски Сибагро Молочные По-сибирски вареные 400 г",
+      "offerId": "1000398861",
+      "sku": "17775110",
+      "name": "Сосиски Сибагро Молочные По-сибирски вареные 400 г",
+      "displayQuantity": "400 г",
+      "requestedPackages": 1,
+      "packagePriceRub": 129,
+      "lineTotalRub": 129,
+      "imageUrl": "https://imgproxy.kuper.ru/imgproxy/width-auto/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzE3Nzc1MTEwL29yaWdpbmFsLzEvMjAyMi0wOC0yM1QxOSUzQTU1JTNBMTEuNDE3MDAwJTJCMDAlM0EwMC8xNzc3NTExMF8xLmpwZw==",
+      "productUrl": "https://web.kuper.ru/product/sosiski-sibagro-molochnye-po-sibirski-varenye-400-g-742c8ff?sid=6659",
+      "matchedAttributes": [
+        "сосиски",
+        "бренд Сибагро",
+        "Молочные По-сибирски",
+        "вареные",
+        "масса 400 г"
+      ],
+      "selectionReasonCodes": [
+        "exact_semantic_match",
+        "best_comparable_unit_price",
+        "exact_brand_match",
+        "exact_variant_match",
+        "exact_package_quantity"
+      ],
+      "consumerWarnings": [],
+      "consentRequired": false,
+      "originalPriceRub": 259.98,
+      "discountAmountRub": 130.98,
+      "discountPercent": 50.38,
+      "computedUnitPriceRub": 322.5,
+      "computedUnitBasis": "kilogram",
+      "unitPriceAvailable": true,
+      "available": true,
+      "catalogFetchedAt": "2026-07-23T09:41:36Z",
+      "economicallyUsefulSubstitutions": [
+        {
+          "offerId": "8000109412",
+          "sku": "50773366",
+          "name": "Сосиски варёные Сливочные Delikaiser 320 г",
+          "displayQuantity": "320 г",
+          "packagePriceRub": 94,
+          "originalPriceRub": 199.98,
+          "discountAmountRub": 105.98,
+          "discountPercent": 53,
+          "computedUnitPriceRub": 293.75,
+          "computedUnitBasis": "kilogram",
+          "packagePriceDeltaRub": -35,
+          "unitPriceDeltaRub": -28.75,
+          "unitPriceBasis": "kilogram",
+          "referenceQuantityCostDeltaRub": -11.5,
+          "referenceQuantity": 0.4,
+          "materialDifferences": [
+            "другой бренд",
+            "разновидность Сливочные вместо Молочные По-сибирски",
+            "масса 320 г вместо 400 г"
+          ],
+          "consumerWarnings": [],
+          "consentRequired": true,
+          "imageUrl": "https://imgproxy.kuper.ru/imgproxy/width-auto/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzUwNzczMzY2L29yaWdpbmFsLzEvMjAyNi0wNS0xMiUyMDEzJTNBNDUlM0EzMi41NDE3NTMlMkIwMCUzQTAwLzUwNzczMzY2XzEuanBn",
+          "productUrl": "https://web.kuper.ru/product/sosiski-varyonye-slivochnye-delikaiser-320-g?sid=6659"
+        }
+      ],
+      "economicallyUsefulSubstitutionCount": 1,
+      "otherAcceptableSubstitutionCount": 4
+    },
+    {
+      "lineId": "line-3",
+      "originalText": "Каша ФрутоНяня пшеничная молочная с 6 месяцев 200 мл",
+      "offerId": "1059990188",
+      "sku": "29191",
+      "name": "Каша ФрутоНяня пшеничная молочная с 6 месяцев 200 мл",
+      "displayQuantity": "200 мл",
+      "requestedPackages": 1,
+      "packagePriceRub": 43,
+      "lineTotalRub": 43,
+      "imageUrl": "https://imgproxy.kuper.ru/imgproxy/width-auto/czM6Ly9zYi1vYnMtcHJvZC1jb250ZW50LWltYWdlczAxL3Byb2R1Y3RzLzI5MTkxL29yaWdpbmFsLzEvMjAyNi0wNC0yMSUyMDE3JTNBMTMlM0ExNC4wODQ0NTUlMkIwMCUzQTAwLzI5MTkxXzEuanBn",
+      "productUrl": "https://web.kuper.ru/product/kasha-frutonyanya-pshenichnaya-molochnaya-s-6-mesyatsev-200-ml-358707a?sid=6659",
+      "matchedAttributes": [
+        "бренд ФрутоНяня",
+        "пшеничная",
+        "молочная",
+        "с 6 месяцев",
+        "200 мл"
+      ],
+      "selectionReasonCodes": [
+        "exact_semantic_match",
+        "exact_brand_match",
+        "exact_variant_match",
+        "exact_package_quantity",
+        "requested_age_match",
+        "quantity_conflict_preserved"
+      ],
+      "consumerWarnings": [],
+      "consentRequired": false,
+      "originalPriceRub": 89.98,
+      "discountAmountRub": 46.98,
+      "discountPercent": 52.21,
+      "computedUnitPriceRub": null,
+      "computedUnitBasis": null,
+      "unitPriceAvailable": false,
+      "available": true,
+      "catalogFetchedAt": "2026-07-23T09:41:36Z",
+      "economicallyUsefulSubstitutions": [],
+      "economicallyUsefulSubstitutionCount": 0,
+      "otherAcceptableSubstitutionCount": 5
+    }
+  ],
+  "unresolvedLines": [],
+  "consentRequiredLines": [],
+  "limitations": [
+    "Корзина рассчитана для одного магазина и одной витрины.",
+    "Доставка не включена в productSubtotalRub.",
+    "Сервисные сборы не включены в productSubtotalRub.",
+    "Минимальная сумма заказа не учтена.",
+    "Будущие скидки уровня корзины не учтены.",
+    "Промокоды не учтены.",
+    "Наличие отражает только момент получения каждого каталога.",
+    "Итоговая экономия не заявляется: альтернативная корзина и пользовательский baseline отсутствуют."
+  ]
+}

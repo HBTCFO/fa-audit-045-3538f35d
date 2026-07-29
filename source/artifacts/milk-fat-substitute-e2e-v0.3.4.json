@@ -1,0 +1,80 @@
+{
+  "checks": {
+    "externalPwaContractUnchanged": true,
+    "providerSentinelAbsent": true,
+    "safePrimarySelected": true,
+    "sourceOrderByteEquivalent": true,
+    "suspectedMarkerNotSelectedOrExported": true,
+    "unsafeOnlyAsDisclosedConsentSubstitution": true
+  },
+  "direct": {
+    "catalogCallCount": 1,
+    "fakeProviderCallCount": 1,
+    "result": {
+      "consentRequiredLines": [],
+      "primaryOfferId": "3301",
+      "primaryPackagePriceRub": 70,
+      "schemaVersion": "foodagent-pwa-basket-plan-v1.1",
+      "substitutions": [
+        {
+          "consentRequired": true,
+          "consumerWarnings": [
+            "СЗМЖ: продукт содержит заменитель молочного жира."
+          ],
+          "materialDifferences": [
+            "содержит заменитель молочного жира (СЗМЖ)"
+          ],
+          "offerId": "3302",
+          "packagePriceRub": 50
+        }
+      ],
+      "unresolvedReasons": []
+    }
+  },
+  "provenance": {
+    "browserCalls": 0,
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_regression",
+    "kuperCalls": 0,
+    "liveJobs": 0,
+    "networkCalls": 0,
+    "realProviderCalls": 0
+  },
+  "reverse": {
+    "catalogCallCount": 1,
+    "fakeProviderCallCount": 1,
+    "result": {
+      "consentRequiredLines": [],
+      "primaryOfferId": "3301",
+      "primaryPackagePriceRub": 70,
+      "schemaVersion": "foodagent-pwa-basket-plan-v1.1",
+      "substitutions": [
+        {
+          "consentRequired": true,
+          "consumerWarnings": [
+            "СЗМЖ: продукт содержит заменитель молочного жира."
+          ],
+          "materialDifferences": [
+            "содержит заменитель молочного жира (СЗМЖ)"
+          ],
+          "offerId": "3302",
+          "packagePriceRub": 50
+        }
+      ],
+      "unresolvedReasons": []
+    }
+  },
+  "schemaVersion": "foodagent-milk-fat-substitute-e2e-v0.3.4",
+  "suspectedMarker": {
+    "catalogCallCount": 1,
+    "fakeProviderCallCount": 1,
+    "result": {
+      "consentRequiredLines": [],
+      "primaryOfferId": "3301",
+      "primaryPackagePriceRub": 70,
+      "schemaVersion": "foodagent-pwa-basket-plan-v1.1",
+      "substitutions": [],
+      "unresolvedReasons": []
+    }
+  }
+}

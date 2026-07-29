@@ -1,0 +1,285 @@
+{
+  "checks": {
+    "explicitChilledFishSelectsFillet": true,
+    "explicitGroundSelectsGround": true,
+    "explicitPickledSelectsPickled": true,
+    "explicitUltraSelectsUltra": true,
+    "externalEffects": {
+      "cdpCalls": 0,
+      "networkCalls": 0,
+      "realAiCalls": 0,
+      "subprocessCalls": 0
+    },
+    "genericCoffeeRequiresClarification": true,
+    "genericCucumberRequiresClarification": true,
+    "genericMilkSelectsPasteurized": true,
+    "pwaPlanVersionUnchanged": true
+  },
+  "fixtureProvenance": {
+    "aiCalls": 0,
+    "basis": "Обезличенные синтетические товары для проверки семантических групп; данные не являются свежим или одновременно полученным каталогом Купера.",
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_variant_fixture",
+    "networkCalls": 0,
+    "subprocessCalls": 0
+  },
+  "scenarios": [
+    {
+      "clarification": null,
+      "execution": {
+        "catalogCalls": 1,
+        "cdpCalls": 0,
+        "combinedProviderCalls": 1,
+        "networkCalls": 0,
+        "pipelineAiCalls": 1,
+        "pipelineApiCalls": 1,
+        "realAiCalls": 0,
+        "retries": 0,
+        "subprocessCalls": 0
+      },
+      "fixtureKey": "milk",
+      "plan": {
+        "consentRequiredLineCount": 0,
+        "schemaVersion": "foodagent-pwa-basket-plan-v1.1",
+        "selectedLineCount": 1,
+        "unresolvedLineCount": 0
+      },
+      "request": "молоко 2,5%",
+      "selectedGroupId": "variant-a3b6d15457b9c9451b50",
+      "selectedGroupLabel": "Пастеризованное молоко",
+      "selectedOfferId": "2101",
+      "status": "resolved",
+      "typedDifferences": [
+        {
+          "code": "ultra_pasteurized_processing",
+          "consentRequired": false,
+          "severity": "notable",
+          "source": "verified_domain",
+          "userDescription": "ультрапастеризованное вместо обычного пастеризованного"
+        }
+      ]
+    },
+    {
+      "clarification": null,
+      "execution": {
+        "catalogCalls": 1,
+        "cdpCalls": 0,
+        "combinedProviderCalls": 1,
+        "networkCalls": 0,
+        "pipelineAiCalls": 1,
+        "pipelineApiCalls": 1,
+        "realAiCalls": 0,
+        "retries": 0,
+        "subprocessCalls": 0
+      },
+      "fixtureKey": "milk-explicit-ultra",
+      "plan": {
+        "consentRequiredLineCount": 0,
+        "schemaVersion": "foodagent-pwa-basket-plan-v1.1",
+        "selectedLineCount": 1,
+        "unresolvedLineCount": 0
+      },
+      "request": "молоко ультрапастеризованное 2,5%",
+      "selectedGroupId": "variant-caf5272317e83f389026",
+      "selectedGroupLabel": "Ультрапастеризованное молоко",
+      "selectedOfferId": "2102",
+      "status": "resolved",
+      "typedDifferences": []
+    },
+    {
+      "clarification": {
+        "options": [
+          {
+            "chooseBestValue": false,
+            "groupIds": [
+              "variant-20859191b4b8e4473c62"
+            ],
+            "label": "Маринованные"
+          },
+          {
+            "chooseBestValue": false,
+            "groupIds": [
+              "variant-7c5b52484eca34f5092c"
+            ],
+            "label": "Свежие"
+          },
+          {
+            "chooseBestValue": true,
+            "groupIds": [],
+            "label": "Неважно — выберите выгоднее"
+          }
+        ],
+        "question": "Какой вариант вам нужен?"
+      },
+      "execution": {
+        "catalogCalls": 1,
+        "cdpCalls": 0,
+        "combinedProviderCalls": 1,
+        "networkCalls": 0,
+        "pipelineAiCalls": 1,
+        "pipelineApiCalls": 1,
+        "realAiCalls": 0,
+        "retries": 0,
+        "subprocessCalls": 0
+      },
+      "fixtureKey": "cucumber",
+      "plan": {
+        "consentRequiredLineCount": 0,
+        "schemaVersion": "foodagent-pwa-basket-plan-v1.1",
+        "selectedLineCount": 0,
+        "unresolvedLineCount": 1
+      },
+      "request": "огурцы",
+      "selectedGroupId": null,
+      "selectedGroupLabel": null,
+      "selectedOfferId": null,
+      "status": "clarification_required",
+      "typedDifferences": []
+    },
+    {
+      "clarification": null,
+      "execution": {
+        "catalogCalls": 1,
+        "cdpCalls": 0,
+        "combinedProviderCalls": 1,
+        "networkCalls": 0,
+        "pipelineAiCalls": 1,
+        "pipelineApiCalls": 1,
+        "realAiCalls": 0,
+        "retries": 0,
+        "subprocessCalls": 0
+      },
+      "fixtureKey": "cucumber-pickled",
+      "plan": {
+        "consentRequiredLineCount": 0,
+        "schemaVersion": "foodagent-pwa-basket-plan-v1.1",
+        "selectedLineCount": 1,
+        "unresolvedLineCount": 0
+      },
+      "request": "огурцы маринованные",
+      "selectedGroupId": "variant-20859191b4b8e4473c62",
+      "selectedGroupLabel": "Маринованные",
+      "selectedOfferId": "2202",
+      "status": "resolved",
+      "typedDifferences": []
+    },
+    {
+      "clarification": {
+        "options": [
+          {
+            "chooseBestValue": false,
+            "groupIds": [
+              "variant-263bf2800b0ea65a4d36"
+            ],
+            "label": "Молотый"
+          },
+          {
+            "chooseBestValue": false,
+            "groupIds": [
+              "variant-3b51e32011c0ff9ecf3a"
+            ],
+            "label": "В капсулах"
+          },
+          {
+            "chooseBestValue": false,
+            "groupIds": [
+              "variant-4a72adf364ff77e9c938"
+            ],
+            "label": "Растворимый"
+          },
+          {
+            "chooseBestValue": false,
+            "groupIds": [
+              "variant-758e4b459e760b3b28a9"
+            ],
+            "label": "В зёрнах"
+          },
+          {
+            "chooseBestValue": true,
+            "groupIds": [],
+            "label": "Неважно — выберите выгоднее"
+          }
+        ],
+        "question": "Какой вариант вам нужен?"
+      },
+      "execution": {
+        "catalogCalls": 1,
+        "cdpCalls": 0,
+        "combinedProviderCalls": 1,
+        "networkCalls": 0,
+        "pipelineAiCalls": 1,
+        "pipelineApiCalls": 1,
+        "realAiCalls": 0,
+        "retries": 0,
+        "subprocessCalls": 0
+      },
+      "fixtureKey": "coffee",
+      "plan": {
+        "consentRequiredLineCount": 0,
+        "schemaVersion": "foodagent-pwa-basket-plan-v1.1",
+        "selectedLineCount": 0,
+        "unresolvedLineCount": 1
+      },
+      "request": "кофе",
+      "selectedGroupId": null,
+      "selectedGroupLabel": null,
+      "selectedOfferId": null,
+      "status": "clarification_required",
+      "typedDifferences": []
+    },
+    {
+      "clarification": null,
+      "execution": {
+        "catalogCalls": 1,
+        "cdpCalls": 0,
+        "combinedProviderCalls": 1,
+        "networkCalls": 0,
+        "pipelineAiCalls": 1,
+        "pipelineApiCalls": 1,
+        "realAiCalls": 0,
+        "retries": 0,
+        "subprocessCalls": 0
+      },
+      "fixtureKey": "coffee-ground",
+      "plan": {
+        "consentRequiredLineCount": 0,
+        "schemaVersion": "foodagent-pwa-basket-plan-v1.1",
+        "selectedLineCount": 1,
+        "unresolvedLineCount": 0
+      },
+      "request": "кофе молотый",
+      "selectedGroupId": "variant-263bf2800b0ea65a4d36",
+      "selectedGroupLabel": "Молотый",
+      "selectedOfferId": "2302",
+      "status": "resolved",
+      "typedDifferences": []
+    },
+    {
+      "clarification": null,
+      "execution": {
+        "catalogCalls": 1,
+        "cdpCalls": 0,
+        "combinedProviderCalls": 1,
+        "networkCalls": 0,
+        "pipelineAiCalls": 1,
+        "pipelineApiCalls": 1,
+        "realAiCalls": 0,
+        "retries": 0,
+        "subprocessCalls": 0
+      },
+      "fixtureKey": "fish",
+      "plan": {
+        "consentRequiredLineCount": 0,
+        "schemaVersion": "foodagent-pwa-basket-plan-v1.1",
+        "selectedLineCount": 1,
+        "unresolvedLineCount": 0
+      },
+      "request": "рыба охлаждённая",
+      "selectedGroupId": "variant-c4f436460aed077b1436",
+      "selectedGroupLabel": "Охлаждённое филе",
+      "selectedOfferId": "2401",
+      "status": "resolved",
+      "typedDifferences": []
+    }
+  ]
+}

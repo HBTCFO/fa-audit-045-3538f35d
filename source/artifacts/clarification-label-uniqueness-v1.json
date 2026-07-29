@@ -1,0 +1,101 @@
+{
+  "checks": {
+    "allGroupsCoveredExactlyOnce": true,
+    "chooseBestExactlyOnce": true,
+    "normalizedLabelsUnique": true,
+    "technicalIdentifiersAbsent": true
+  },
+  "fixtureProvenance": {
+    "aiCalls": 0,
+    "basis": "Обезличенные синтетические товары для проверки семантических групп; данные не являются свежим или одновременно полученным каталогом Купера.",
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_variant_fixture",
+    "networkCalls": 0,
+    "subprocessCalls": 0
+  },
+  "options": [
+    {
+      "chooseBestValue": false,
+      "groupIds": [
+        "variant-15e1548c2f12497fb33d"
+      ],
+      "label": "Копчёная готовая рыба"
+    },
+    {
+      "chooseBestValue": false,
+      "groupIds": [
+        "variant-18eb3557d3b4ce1130f3"
+      ],
+      "label": "Форма не указана, охлаждённая"
+    },
+    {
+      "chooseBestValue": false,
+      "groupIds": [
+        "variant-2979f4c3a7f5ae866f9c"
+      ],
+      "label": "Готовая замороженная рыба"
+    },
+    {
+      "chooseBestValue": false,
+      "groupIds": [
+        "variant-5aec8a77fd0b6f087fd3"
+      ],
+      "label": "Форма не указана, замороженная"
+    },
+    {
+      "chooseBestValue": false,
+      "groupIds": [
+        "variant-694851e42fc8b26e1d3c"
+      ],
+      "label": "Стейк, способ хранения не указан"
+    },
+    {
+      "chooseBestValue": false,
+      "groupIds": [
+        "variant-838f1c0514ffcea50ca1"
+      ],
+      "label": "Филе, способ хранения не указан"
+    },
+    {
+      "chooseBestValue": false,
+      "groupIds": [
+        "variant-ae13686eb2ad0d91024b"
+      ],
+      "label": "Готовая рыба, способ хранения не указан"
+    },
+    {
+      "chooseBestValue": false,
+      "groupIds": [
+        "variant-b30f4d484431f2e64f96"
+      ],
+      "label": "Готовая охлаждённая рыба"
+    },
+    {
+      "chooseBestValue": false,
+      "groupIds": [
+        "variant-ce140a9c67b5c1ccf41a"
+      ],
+      "label": "Целая рыба, способ хранения не указан"
+    },
+    {
+      "chooseBestValue": false,
+      "groupIds": [
+        "variant-e1f00e8ca32c5837b4b5"
+      ],
+      "label": "Солёная готовая рыба"
+    },
+    {
+      "chooseBestValue": false,
+      "groupIds": [
+        "variant-ed7741e9c32a1f001595"
+      ],
+      "label": "Форма и способ хранения не указаны"
+    },
+    {
+      "chooseBestValue": true,
+      "groupIds": [],
+      "label": "Неважно — выберите выгоднее"
+    }
+  ],
+  "status": "clarification_required"
+}

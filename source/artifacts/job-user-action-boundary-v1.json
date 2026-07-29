@@ -1,0 +1,44 @@
+{
+  "behavior": {
+    "busyWaitUsed": false,
+    "cancelWhileWaitingSupported": true,
+    "conflictingAnswerStatus": 409,
+    "privateOptionMappingPersisted": false,
+    "pwaPlanContract": "foodagent-pwa-basket-plan-v1.1",
+    "restartResult": "clarification_expired",
+    "sameAnswerIdempotent": true,
+    "sameJobContinues": true,
+    "secondJobBlockedWhileWaiting": true,
+    "unknownActionStatus": 409
+  },
+  "contract": {
+    "actionType": "choose_product_variant",
+    "answerBodyFields": [
+      "optionId"
+    ],
+    "answerMethod": "POST",
+    "answerPath": "/api/v1/plan-jobs/{jobId}/user-actions/{actionId}",
+    "publicActionFields": [
+      "actionId",
+      "type",
+      "lineId",
+      "question",
+      "options",
+      "expiresAt"
+    ],
+    "publicOptionFields": [
+      "optionId",
+      "label"
+    ],
+    "stage": "waiting_for_clarification",
+    "status": "awaiting_clarification"
+  },
+  "excluded": [
+    "internal semantic-group identifiers",
+    "internal catalog-offer identifiers",
+    "model-generated prose and labels",
+    "model-generated reasons",
+    "internal candidate signals",
+    "diagnostic details"
+  ]
+}

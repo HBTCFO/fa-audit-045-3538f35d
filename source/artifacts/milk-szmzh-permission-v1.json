@@ -1,0 +1,70 @@
+{
+  "checks": {
+    "permissionKeepsDisclosedMaterialSubstitution": true,
+    "permissionKeepsOrdinaryPrimary": true,
+    "requirementSelectsSzmzh": true
+  },
+  "fixtureProvenance": {
+    "aiCalls": 0,
+    "basis": "Обезличенные синтетические товары для проверки семантических групп; данные не являются свежим или одновременно полученным каталогом Купера.",
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_variant_fixture",
+    "networkCalls": 0,
+    "subprocessCalls": 0
+  },
+  "scenarios": [
+    {
+      "request": "молоко 2,5%",
+      "selectedOfferId": "3101",
+      "szmzhPermitted": false,
+      "szmzhRequired": false,
+      "szmzhSubstitution": {
+        "consentRequired": true,
+        "materialDifferences": [
+          "содержит заменитель молочного жира (СЗМЖ)"
+        ],
+        "offerId": "3102"
+      }
+    },
+    {
+      "request": "молоко 2,5%, можно СЗМЖ",
+      "selectedOfferId": "3101",
+      "szmzhPermitted": true,
+      "szmzhRequired": false,
+      "szmzhSubstitution": {
+        "consentRequired": true,
+        "materialDifferences": [
+          "содержит заменитель молочного жира (СЗМЖ)"
+        ],
+        "offerId": "3102"
+      }
+    },
+    {
+      "request": "молоко 2,5%, СЗМЖ допустимо",
+      "selectedOfferId": "3101",
+      "szmzhPermitted": true,
+      "szmzhRequired": false,
+      "szmzhSubstitution": {
+        "consentRequired": true,
+        "materialDifferences": [
+          "содержит заменитель молочного жира (СЗМЖ)"
+        ],
+        "offerId": "3102"
+      }
+    },
+    {
+      "request": "молоко 2,5% СЗМЖ",
+      "selectedOfferId": "3102",
+      "szmzhPermitted": false,
+      "szmzhRequired": true,
+      "szmzhSubstitution": null
+    },
+    {
+      "request": "только молоко СЗМЖ",
+      "selectedOfferId": "3102",
+      "szmzhPermitted": false,
+      "szmzhRequired": true,
+      "szmzhSubstitution": null
+    }
+  ]
+}

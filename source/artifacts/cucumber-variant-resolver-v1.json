@@ -1,0 +1,224 @@
+{
+  "checks": {
+    "allOfferIdsPreserved": true,
+    "pricesAbsentFromSemanticInput": true,
+    "promptStored": false,
+    "providerResponseStored": false,
+    "stableGroupIdsComputedByApplication": true
+  },
+  "fixtureKey": "cucumber",
+  "fixtureProvenance": {
+    "aiCalls": 0,
+    "basis": "Обезличенные синтетические товары для проверки семантических групп; данные не являются свежим или одновременно полученным каталогом Купера.",
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_variant_fixture",
+    "networkCalls": 0,
+    "subprocessCalls": 0
+  },
+  "resolution": {
+    "candidateAssignments": [
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "exact_match",
+        "groupId": "variant-7c5b52484eca34f5092c",
+        "offerId": "2201"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "acceptable_substitute",
+        "groupId": "variant-20859191b4b8e4473c62",
+        "offerId": "2202"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "distant_alternative",
+        "groupId": "variant-fc8d1fb18c5aade0fdd5",
+        "offerId": "2203"
+      }
+    ],
+    "clarification": {
+      "options": [
+        {
+          "chooseBestValue": false,
+          "groupIds": [
+            "variant-20859191b4b8e4473c62"
+          ],
+          "label": "Маринованные"
+        },
+        {
+          "chooseBestValue": false,
+          "groupIds": [
+            "variant-7c5b52484eca34f5092c"
+          ],
+          "label": "Свежие"
+        },
+        {
+          "chooseBestValue": true,
+          "groupIds": [],
+          "label": "Неважно — выберите выгоднее"
+        }
+      ],
+      "question": "Какой вариант вам нужен?"
+    },
+    "confidence": 0.5,
+    "groupDifferences": [],
+    "groups": [
+      {
+        "differences": [],
+        "groupId": "variant-20859191b4b8e4473c62",
+        "label": "Маринованные",
+        "memberOfferIds": [
+          "2202"
+        ]
+      },
+      {
+        "differences": [],
+        "groupId": "variant-7c5b52484eca34f5092c",
+        "label": "Свежие",
+        "memberOfferIds": [
+          "2201"
+        ]
+      },
+      {
+        "differences": [],
+        "groupId": "variant-fc8d1fb18c5aade0fdd5",
+        "label": "Бочковые",
+        "memberOfferIds": [
+          "2203"
+        ]
+      }
+    ],
+    "policyVersion": "product-variant-resolver-v1.6",
+    "productFamily": "огурцы",
+    "reasonCodes": [
+      "multiple_meanings_require_clarification"
+    ],
+    "selectedGroupId": null,
+    "status": "clarification_required",
+    "userExplanation": null
+  },
+  "semanticInput": {
+    "candidates": [
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "exact_match",
+        "name": "Огурцы среднеплодные свежие 600 г",
+        "normalizedQuantity": {
+          "quantity": 0.6,
+          "unit": "kilogram"
+        },
+        "offerId": "2201",
+        "volumeFromNameRaw": "600 г",
+        "volumeRaw": "600 г"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "acceptable_substitute",
+        "name": "Огурцы маринованные хрустящие 680 г",
+        "normalizedQuantity": {
+          "quantity": 0.68,
+          "unit": "kilogram"
+        },
+        "offerId": "2202",
+        "volumeFromNameRaw": "680 г",
+        "volumeRaw": "680 г"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "distant_alternative",
+        "name": "Огурцы солёные бочковые 500 г",
+        "normalizedQuantity": {
+          "quantity": 0.5,
+          "unit": "kilogram"
+        },
+        "offerId": "2203",
+        "volumeFromNameRaw": "500 г",
+        "volumeRaw": "500 г"
+      }
+    ],
+    "shoppingIntent": {
+      "clarificationNeeded": false,
+      "clarificationQuestion": null,
+      "explicitAttributes": [],
+      "interpretationConfidence": 0.98,
+      "originalQuery": "огурцы",
+      "preferences": [],
+      "productType": "огурцы",
+      "requestedQuantity": null,
+      "safetyConstraints": [],
+      "substitutionPolicy": "unspecified"
+    }
+  }
+}

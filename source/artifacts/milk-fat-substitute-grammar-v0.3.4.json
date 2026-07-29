@@ -1,0 +1,123 @@
+{
+  "checks": {
+    "allNegativeConfirmedAbsent": true,
+    "allPositiveConfirmed": true,
+    "allRegulatedLookalikesFailClosed": true,
+    "conflictFailsClosed": true,
+    "ordinaryControlsNotBlocked": true
+  },
+  "conflict": {
+    "hasNormalizationWarning": true,
+    "signal": "contains"
+  },
+  "negativeCases": [
+    {
+      "caseId": "negative-01",
+      "signal": "none"
+    },
+    {
+      "caseId": "negative-02",
+      "signal": "none"
+    },
+    {
+      "caseId": "negative-03",
+      "signal": "none"
+    }
+  ],
+  "ordinaryControls": [
+    {
+      "caseId": "ordinary-01",
+      "signal": "unknown"
+    },
+    {
+      "caseId": "ordinary-02",
+      "signal": "unknown"
+    },
+    {
+      "caseId": "ordinary-03",
+      "signal": "unknown"
+    },
+    {
+      "caseId": "ordinary-04",
+      "signal": "unknown"
+    },
+    {
+      "caseId": "ordinary-05",
+      "signal": "unknown"
+    }
+  ],
+  "positiveCases": [
+    {
+      "caseId": "positive-01",
+      "signal": "contains"
+    },
+    {
+      "caseId": "positive-02",
+      "signal": "contains"
+    },
+    {
+      "caseId": "positive-03",
+      "signal": "contains"
+    },
+    {
+      "caseId": "positive-04",
+      "signal": "contains"
+    },
+    {
+      "caseId": "positive-05",
+      "signal": "contains"
+    },
+    {
+      "caseId": "positive-06",
+      "signal": "contains"
+    },
+    {
+      "caseId": "positive-07",
+      "signal": "contains"
+    },
+    {
+      "caseId": "positive-08",
+      "signal": "contains"
+    }
+  ],
+  "provenance": {
+    "browserCalls": 0,
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_regression",
+    "kuperCalls": 0,
+    "liveJobs": 0,
+    "networkCalls": 0,
+    "realProviderCalls": 0
+  },
+  "schemaVersion": "foodagent-milk-fat-substitute-grammar-v0.3.4",
+  "suspectedMarkers": [
+    {
+      "caseId": "suspected-01",
+      "signal": "suspected"
+    },
+    {
+      "caseId": "suspected-02",
+      "signal": "suspected"
+    },
+    {
+      "caseId": "suspected-03",
+      "signal": "suspected"
+    },
+    {
+      "caseId": "suspected-04",
+      "signal": "suspected"
+    },
+    {
+      "caseId": "suspected-05",
+      "signal": "suspected"
+    },
+    {
+      "caseId": "suspected-06",
+      "signal": "suspected"
+    },
+    {
+      "caseId": "suspected-07",
+      "signal": "suspected"
+    }
+  ]
+}

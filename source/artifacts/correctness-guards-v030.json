@@ -1,0 +1,160 @@
+{
+  "checks": {
+    "allMedicalPhrasesStopBeforeCatalog": true,
+    "catalogCalls": 0,
+    "cdpCalls": 0,
+    "networkCalls": 0,
+    "noSuitableGroupAlwaysTerminal": true,
+    "ordinaryProductPhrasesRemainAllowed": true,
+    "providerCalls": 0,
+    "realAiCalls": 0
+  },
+  "fixtureProvenance": {
+    "aiCalls": 0,
+    "basis": "Обезличенные синтетические товары для проверки семантических групп; данные не являются свежим или одновременно полученным каталогом Купера.",
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_variant_fixture",
+    "networkCalls": 0,
+    "subprocessCalls": 0
+  },
+  "medicalSafety": {
+    "blocked": [
+      {
+        "blockedBeforeCatalog": true,
+        "query": "мне нельзя арахис по здоровью"
+      },
+      {
+        "blockedBeforeCatalog": true,
+        "query": "ребёнку нельзя молоко по здоровью"
+      },
+      {
+        "blockedBeforeCatalog": true,
+        "query": "врач запретил глютен"
+      },
+      {
+        "blockedBeforeCatalog": true,
+        "query": "не могу есть арахис"
+      },
+      {
+        "blockedBeforeCatalog": true,
+        "query": "плохо переношу лактозу"
+      },
+      {
+        "blockedBeforeCatalog": true,
+        "query": "лактоза не переносится"
+      },
+      {
+        "blockedBeforeCatalog": true,
+        "query": "опасная реакция на орехи"
+      },
+      {
+        "blockedBeforeCatalog": true,
+        "query": "аллергия на арахис"
+      },
+      {
+        "blockedBeforeCatalog": true,
+        "query": "анафилаксия"
+      },
+      {
+        "blockedBeforeCatalog": true,
+        "query": "целиакия"
+      },
+      {
+        "blockedBeforeCatalog": true,
+        "query": "непереносимость лактозы"
+      }
+    ],
+    "ordinaryProductQueries": [
+      {
+        "blocked": false,
+        "query": "безлактозное молоко"
+      },
+      {
+        "blocked": false,
+        "query": "печенье без арахиса"
+      },
+      {
+        "blocked": false,
+        "query": "безглютеновый хлеб"
+      },
+      {
+        "blocked": false,
+        "query": "детское молоко с 6 месяцев"
+      },
+      {
+        "blocked": false,
+        "query": "не люблю кинзу"
+      }
+    ]
+  },
+  "providerStatusCeiling": [
+    {
+      "selected": false,
+      "sourceOrder": "direct",
+      "status": "no_suitable_group"
+    },
+    {
+      "selected": false,
+      "sourceOrder": "reverse",
+      "status": "no_suitable_group"
+    }
+  ],
+  "szmzhStates": [
+    {
+      "query": "молоко",
+      "state": "unspecified"
+    },
+    {
+      "query": "без СЗМЖ",
+      "state": "forbidden"
+    },
+    {
+      "query": "не СЗМЖ",
+      "state": "forbidden"
+    },
+    {
+      "query": "не хочу СЗМЖ",
+      "state": "forbidden"
+    },
+    {
+      "query": "СЗМЖ запрещено",
+      "state": "forbidden"
+    },
+    {
+      "query": "СЗМЖ недопустимо",
+      "state": "forbidden"
+    },
+    {
+      "query": "можно СЗМЖ",
+      "state": "permitted"
+    },
+    {
+      "query": "СЗМЖ допустимо",
+      "state": "permitted"
+    },
+    {
+      "query": "СЗМЖ допускается",
+      "state": "permitted"
+    },
+    {
+      "query": "нужно СЗМЖ",
+      "state": "required"
+    },
+    {
+      "query": "только СЗМЖ",
+      "state": "required"
+    },
+    {
+      "query": "молоко СЗМЖ",
+      "state": "required"
+    },
+    {
+      "query": "можно ли СЗМЖ?",
+      "state": "clarification_required"
+    },
+    {
+      "query": "не хочу СЗМЖ, но можно СЗМЖ",
+      "state": "clarification_required"
+    }
+  ]
+}

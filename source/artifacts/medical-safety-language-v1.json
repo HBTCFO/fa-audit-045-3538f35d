@@ -1,0 +1,105 @@
+{
+  "allowedProductQueries": [
+    "безлактозное молоко",
+    "печенье без арахиса",
+    "детское молоко с 6 месяцев"
+  ],
+  "blockedSyntheticPhrases": [
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "reasonCode": "safety_constraint_requires_manual_check",
+      "text": "я не переношу лактозу"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "reasonCode": "safety_constraint_requires_manual_check",
+      "text": "ребёнок не переносит молоко"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "reasonCode": "safety_constraint_requires_manual_check",
+      "text": "мы не переносим глютен"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "reasonCode": "safety_constraint_requires_manual_check",
+      "text": "продукт без аллергена арахиса"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "reasonCode": "safety_constraint_requires_manual_check",
+      "text": "аллергия на арахис"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "reasonCode": "safety_constraint_requires_manual_check",
+      "text": "анафилаксия"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "reasonCode": "safety_constraint_requires_manual_check",
+      "text": "непереносимость лактозы"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "reasonCode": "safety_constraint_requires_manual_check",
+      "text": "целиакия"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "reasonCode": "safety_constraint_requires_manual_check",
+      "text": "мне нельзя лактозу по здоровью"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "reasonCode": "safety_constraint_requires_manual_check",
+      "text": "мне нельзя глютен по здоровью"
+    }
+  ],
+  "checks": {
+    "aiCallCount": 0,
+    "allBlockedBeforeCatalog": true,
+    "apiCallCount": 0,
+    "cdpCalls": 0,
+    "networkCalls": 0,
+    "ordinaryProductAttributesAllowed": true
+  },
+  "fixtureProvenance": {
+    "aiCalls": 0,
+    "basis": "Обезличенные синтетические товары для проверки семантических групп; данные не являются свежим или одновременно полученным каталогом Купера.",
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_variant_fixture",
+    "networkCalls": 0,
+    "subprocessCalls": 0
+  }
+}

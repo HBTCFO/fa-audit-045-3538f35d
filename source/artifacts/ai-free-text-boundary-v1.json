@@ -1,0 +1,105 @@
+{
+  "checks": {
+    "catalogCalls": 1,
+    "cdpCalls": 0,
+    "combinedProviderCalls": 1,
+    "matchedAttributesBuiltByApplication": true,
+    "networkCalls": 0,
+    "providerFreeTextAbsent": true,
+    "providerTextCannotRequireConsent": true,
+    "providerWarningsDiscarded": true,
+    "realAiCalls": 0,
+    "subprocessCalls": 0
+  },
+  "fixtureProvenance": {
+    "aiCalls": 0,
+    "basis": "Обезличенные синтетические товары для проверки семантических групп; данные не являются свежим или одновременно полученным каталогом Купера.",
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_variant_fixture",
+    "networkCalls": 0,
+    "subprocessCalls": 0
+  },
+  "projection": {
+    "consumerWarnings": [],
+    "matchedAttributes": [
+      "огурцы",
+      "маринованные"
+    ],
+    "materialDifferences": [],
+    "pwaPlan": {
+      "consentRequiredLines": [],
+      "freshness": {
+        "generatedAt": "2026-07-25T00:01:00Z",
+        "newestCatalogFetchedAt": "2026-07-25T00:00:00Z",
+        "oldestCatalogFetchedAt": "2026-07-25T00:00:00Z"
+      },
+      "generatedAt": "2026-07-25T00:01:00Z",
+      "items": [
+        {
+          "available": true,
+          "catalogFetchedAt": "2026-07-25T00:00:00Z",
+          "computedUnitBasis": "kilogram",
+          "computedUnitPriceRub": 220.44,
+          "consentRequired": false,
+          "consumerWarnings": [],
+          "discountAmountRub": 0,
+          "discountPercent": 0,
+          "displayQuantity": "680 г",
+          "economicallyUsefulSubstitutionCount": 0,
+          "economicallyUsefulSubstitutions": [],
+          "imageUrl": "https://imgproxy.kuper.ru/synthetic/variant/2202.jpg",
+          "lineId": "synthetic-cucumber-pickled-line",
+          "lineTotalRub": 149.9,
+          "matchedAttributes": [
+            "огурцы",
+            "маринованные"
+          ],
+          "name": "Огурцы маринованные хрустящие 680 г",
+          "offerId": "2202",
+          "originalPriceRub": 149.9,
+          "originalText": "огурцы маринованные",
+          "otherAcceptableSubstitutionCount": 0,
+          "packagePriceRub": 149.9,
+          "productUrl": "https://web.kuper.ru/product/synthetic-cucumber-pickled-2202?sid=6659",
+          "requestedPackages": 1,
+          "selectionReasonCodes": [
+            "exact_semantic_match",
+            "best_comparable_unit_price"
+          ],
+          "sku": "82202",
+          "unitPriceAvailable": true
+        }
+      ],
+      "limitations": [
+        "Корзина рассчитана для одного магазина и одной витрины.",
+        "Доставка не включена в productSubtotalRub.",
+        "Сервисные сборы не включены в productSubtotalRub.",
+        "Минимальная сумма заказа не учтена.",
+        "Будущие скидки уровня корзины не учтены.",
+        "Промокоды не учтены.",
+        "Наличие отражает только момент получения каждого каталога.",
+        "Итоговая экономия не заявляется: альтернативная корзина и пользовательский baseline отсутствуют."
+      ],
+      "planId": "plan-63c09b41013b139cdaff65ca",
+      "schemaVersion": "foodagent-pwa-basket-plan-v1.1",
+      "store": {
+        "cartUrl": "https://web.kuper.ru/cart?sid=6659",
+        "displayName": "Магнит Экспресс",
+        "retailerSlug": "magnit_express",
+        "storeId": "6659",
+        "storefrontUrl": "https://web.kuper.ru/magnit_express?sid=6659"
+      },
+      "summary": {
+        "consentRequiredLineCount": 0,
+        "productSubtotalRub": 149.9,
+        "selectedLineCount": 1,
+        "totalPackages": 1,
+        "unresolvedLineCount": 0
+      },
+      "unresolvedLines": []
+    },
+    "request": "огурцы маринованные",
+    "selectedOfferId": "2202",
+    "substitutionOfferIds": []
+  }
+}

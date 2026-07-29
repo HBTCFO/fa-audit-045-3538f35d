@@ -1,0 +1,241 @@
+{
+  "checks": {
+    "allOfferIdsPreserved": true,
+    "pricesAbsentFromSemanticInput": true,
+    "promptStored": false,
+    "providerResponseStored": false,
+    "stableGroupIdsComputedByApplication": true
+  },
+  "fixtureKey": "milk",
+  "fixtureProvenance": {
+    "aiCalls": 0,
+    "basis": "Обезличенные синтетические товары для проверки семантических групп; данные не являются свежим или одновременно полученным каталогом Купера.",
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_variant_fixture",
+    "networkCalls": 0,
+    "subprocessCalls": 0
+  },
+  "resolution": {
+    "candidateAssignments": [
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": 2.5,
+          "lactoseFree": false,
+          "milkFatSubstitute": "none",
+          "processingMethod": "pasteurized",
+          "productVariant": [
+            "пастеризованное"
+          ],
+          "rawMarkers": [
+            "БЗМЖ"
+          ],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "exact_match",
+        "groupId": "variant-a3b6d15457b9c9451b50",
+        "offerId": "2101"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": 2.5,
+          "lactoseFree": false,
+          "milkFatSubstitute": "none",
+          "processingMethod": "ultra_pasteurized",
+          "productVariant": [
+            "ультрапастеризованное"
+          ],
+          "rawMarkers": [
+            "БЗМЖ"
+          ],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "exact_match",
+        "groupId": "variant-caf5272317e83f389026",
+        "offerId": "2102"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": 2.5,
+          "lactoseFree": false,
+          "milkFatSubstitute": "none",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [
+            "БЗМЖ"
+          ],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "exact_match",
+        "groupId": "variant-b073720eed9ea7e65b0b",
+        "offerId": "2103"
+      }
+    ],
+    "clarification": null,
+    "confidence": 1.0,
+    "groupDifferences": [
+      {
+        "code": "ultra_pasteurized_processing",
+        "consentRequired": false,
+        "severity": "notable",
+        "source": "verified_domain",
+        "userDescription": "ультрапастеризованное вместо обычного пастеризованного"
+      }
+    ],
+    "groups": [
+      {
+        "differences": [],
+        "groupId": "variant-a3b6d15457b9c9451b50",
+        "label": "Пастеризованное молоко",
+        "memberOfferIds": [
+          "2101"
+        ]
+      },
+      {
+        "differences": [],
+        "groupId": "variant-b073720eed9ea7e65b0b",
+        "label": "Молоко без указанного способа обработки",
+        "memberOfferIds": [
+          "2103"
+        ]
+      },
+      {
+        "differences": [
+          {
+            "code": "ultra_pasteurized_processing",
+            "consentRequired": false,
+            "severity": "notable",
+            "source": "verified_domain",
+            "userDescription": "ультрапастеризованное вместо обычного пастеризованного"
+          }
+        ],
+        "groupId": "variant-caf5272317e83f389026",
+        "label": "Ультрапастеризованное молоко",
+        "memberOfferIds": [
+          "2102"
+        ]
+      }
+    ],
+    "policyVersion": "product-variant-resolver-v1.6",
+    "productFamily": "молоко",
+    "reasonCodes": [
+      "milk_deterministic_policy_applied",
+      "selected_processing_pasteurized",
+      "generic_milk_prefers_ordinary_processing"
+    ],
+    "selectedGroupId": "variant-a3b6d15457b9c9451b50",
+    "status": "resolved",
+    "userExplanation": null
+  },
+  "semanticInput": {
+    "candidates": [
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": 2.5,
+          "lactoseFree": false,
+          "milkFatSubstitute": "none",
+          "processingMethod": "pasteurized",
+          "productVariant": [
+            "пастеризованное"
+          ],
+          "rawMarkers": [
+            "БЗМЖ"
+          ],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "exact_match",
+        "name": "Молоко пастеризованное «Простоквашино» 2,5% БЗМЖ охлажденное 930 мл",
+        "normalizedQuantity": {
+          "quantity": 0.93,
+          "unit": "liter"
+        },
+        "offerId": "2101",
+        "volumeFromNameRaw": "930 мл",
+        "volumeRaw": "930 мл"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": 2.5,
+          "lactoseFree": false,
+          "milkFatSubstitute": "none",
+          "processingMethod": "ultra_pasteurized",
+          "productVariant": [
+            "ультрапастеризованное"
+          ],
+          "rawMarkers": [
+            "БЗМЖ"
+          ],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "exact_match",
+        "name": "Молоко 2,5% ультрапастеризованное 800 мл Моя цена БЗМЖ",
+        "normalizedQuantity": {
+          "quantity": 0.8,
+          "unit": "liter"
+        },
+        "offerId": "2102",
+        "volumeFromNameRaw": "800 мл",
+        "volumeRaw": "800 мл"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": 2.5,
+          "lactoseFree": false,
+          "milkFatSubstitute": "none",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [
+            "БЗМЖ"
+          ],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "exact_match",
+        "name": "Молоко 2,5% БЗМЖ 900 мл",
+        "normalizedQuantity": {
+          "quantity": 0.9,
+          "unit": "liter"
+        },
+        "offerId": "2103",
+        "volumeFromNameRaw": "900 мл",
+        "volumeRaw": "900 мл"
+      }
+    ],
+    "shoppingIntent": {
+      "clarificationNeeded": false,
+      "clarificationQuestion": null,
+      "explicitAttributes": [
+        "жирность 2,5%"
+      ],
+      "interpretationConfidence": 0.98,
+      "originalQuery": "молоко 2,5%",
+      "preferences": [],
+      "productType": "молоко",
+      "requestedQuantity": null,
+      "safetyConstraints": [],
+      "substitutionPolicy": "unspecified"
+    }
+  }
+}

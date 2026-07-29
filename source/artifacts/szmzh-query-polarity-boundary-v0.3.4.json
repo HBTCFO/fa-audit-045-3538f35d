@@ -1,0 +1,506 @@
+{
+  "cases": [
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-01-01",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-01-02",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-01-03",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-01-04",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-01-05",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-01-06",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-02-01",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-02-02",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-02-03",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-02-04",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-02-05",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-02-06",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-03-01",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-03-02",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-03-03",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-03-04",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-03-05",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-03-06",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-04-01",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-04-02",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-04-03",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-04-04",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-04-05",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-04-06",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-05-01",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-05-02",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-05-03",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-05-04",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-05-05",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "forbidden",
+      "caseId": "forbidden-05-06",
+      "expectedState": "forbidden"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-01-01",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-01-02",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-01-03",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-01-04",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-01-05",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-01-06",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-02-01",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-02-02",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-02-03",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-02-04",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-02-05",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-02-06",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-03-01",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-03-02",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-03-03",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-03-04",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-03-05",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-03-06",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-04-01",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-04-02",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-04-03",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-04-04",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-04-05",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "permitted",
+      "caseId": "permitted-04-06",
+      "expectedState": "permitted"
+    },
+    {
+      "actualState": "required",
+      "caseId": "required-01-01",
+      "expectedState": "required"
+    },
+    {
+      "actualState": "required",
+      "caseId": "required-01-02",
+      "expectedState": "required"
+    },
+    {
+      "actualState": "required",
+      "caseId": "required-01-03",
+      "expectedState": "required"
+    },
+    {
+      "actualState": "required",
+      "caseId": "required-01-04",
+      "expectedState": "required"
+    },
+    {
+      "actualState": "required",
+      "caseId": "required-01-05",
+      "expectedState": "required"
+    },
+    {
+      "actualState": "required",
+      "caseId": "required-01-06",
+      "expectedState": "required"
+    },
+    {
+      "actualState": "required",
+      "caseId": "required-02-01",
+      "expectedState": "required"
+    },
+    {
+      "actualState": "required",
+      "caseId": "required-02-02",
+      "expectedState": "required"
+    },
+    {
+      "actualState": "required",
+      "caseId": "required-02-03",
+      "expectedState": "required"
+    },
+    {
+      "actualState": "required",
+      "caseId": "required-02-04",
+      "expectedState": "required"
+    },
+    {
+      "actualState": "required",
+      "caseId": "required-02-05",
+      "expectedState": "required"
+    },
+    {
+      "actualState": "required",
+      "caseId": "required-02-06",
+      "expectedState": "required"
+    },
+    {
+      "actualState": "required",
+      "caseId": "required-03-01",
+      "expectedState": "required"
+    },
+    {
+      "actualState": "required",
+      "caseId": "required-03-02",
+      "expectedState": "required"
+    },
+    {
+      "actualState": "required",
+      "caseId": "required-03-03",
+      "expectedState": "required"
+    },
+    {
+      "actualState": "required",
+      "caseId": "required-03-04",
+      "expectedState": "required"
+    },
+    {
+      "actualState": "required",
+      "caseId": "required-03-05",
+      "expectedState": "required"
+    },
+    {
+      "actualState": "required",
+      "caseId": "required-03-06",
+      "expectedState": "required"
+    },
+    {
+      "actualState": "clarification_required",
+      "caseId": "clarification_required-01-01",
+      "expectedState": "clarification_required"
+    },
+    {
+      "actualState": "clarification_required",
+      "caseId": "clarification_required-01-02",
+      "expectedState": "clarification_required"
+    },
+    {
+      "actualState": "clarification_required",
+      "caseId": "clarification_required-01-03",
+      "expectedState": "clarification_required"
+    },
+    {
+      "actualState": "clarification_required",
+      "caseId": "clarification_required-01-04",
+      "expectedState": "clarification_required"
+    },
+    {
+      "actualState": "clarification_required",
+      "caseId": "clarification_required-01-05",
+      "expectedState": "clarification_required"
+    },
+    {
+      "actualState": "clarification_required",
+      "caseId": "clarification_required-01-06",
+      "expectedState": "clarification_required"
+    },
+    {
+      "actualState": "clarification_required",
+      "caseId": "clarification_required-02-01",
+      "expectedState": "clarification_required"
+    },
+    {
+      "actualState": "clarification_required",
+      "caseId": "clarification_required-02-02",
+      "expectedState": "clarification_required"
+    },
+    {
+      "actualState": "clarification_required",
+      "caseId": "clarification_required-02-03",
+      "expectedState": "clarification_required"
+    },
+    {
+      "actualState": "clarification_required",
+      "caseId": "clarification_required-02-04",
+      "expectedState": "clarification_required"
+    },
+    {
+      "actualState": "clarification_required",
+      "caseId": "clarification_required-02-05",
+      "expectedState": "clarification_required"
+    },
+    {
+      "actualState": "clarification_required",
+      "caseId": "clarification_required-02-06",
+      "expectedState": "clarification_required"
+    }
+  ],
+  "checks": {
+    "allPhraseClassesMatch": true,
+    "forbiddenRemovesUnsafeOffer": true,
+    "permittedDisclosesConsent": true,
+    "permittedKeepsSafePrimary": true,
+    "requiredCreatesConsentLine": true
+  },
+  "pipelineControls": {
+    "forbidden": {
+      "catalogCallCount": 1,
+      "fakeProviderCallCount": 1,
+      "result": {
+        "consentRequiredLines": [],
+        "primaryOfferId": null,
+        "primaryPackagePriceRub": null,
+        "schemaVersion": "foodagent-pwa-basket-plan-v1.1",
+        "substitutions": [],
+        "unresolvedReasons": [
+          "matcher_output_validation_error"
+        ]
+      }
+    },
+    "permitted": {
+      "catalogCallCount": 1,
+      "fakeProviderCallCount": 1,
+      "result": {
+        "consentRequiredLines": [],
+        "primaryOfferId": "3301",
+        "primaryPackagePriceRub": 70,
+        "schemaVersion": "foodagent-pwa-basket-plan-v1.1",
+        "substitutions": [
+          {
+            "consentRequired": true,
+            "consumerWarnings": [
+              "СЗМЖ: продукт содержит заменитель молочного жира."
+            ],
+            "materialDifferences": [
+              "содержит заменитель молочного жира (СЗМЖ)"
+            ],
+            "offerId": "3302",
+            "packagePriceRub": 50
+          }
+        ],
+        "unresolvedReasons": []
+      }
+    },
+    "required": {
+      "catalogCallCount": 1,
+      "fakeProviderCallCount": 1,
+      "result": {
+        "consentRequiredLines": [
+          {
+            "consumerWarnings": [
+              "СЗМЖ: продукт содержит заменитель молочного жира."
+            ],
+            "lineId": "line-milk-v033",
+            "materialDifferences": [
+              "содержит заменитель молочного жира (СЗМЖ)"
+            ],
+            "proposedOfferId": "3302"
+          }
+        ],
+        "primaryOfferId": null,
+        "primaryPackagePriceRub": null,
+        "schemaVersion": "foodagent-pwa-basket-plan-v1.1",
+        "substitutions": [],
+        "unresolvedReasons": [
+          "material_difference_requires_consent"
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "browserCalls": 0,
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_regression",
+    "kuperCalls": 0,
+    "liveJobs": 0,
+    "networkCalls": 0,
+    "realProviderCalls": 0
+  },
+  "schemaVersion": "foodagent-szmzh-query-polarity-v0.3.4"
+}

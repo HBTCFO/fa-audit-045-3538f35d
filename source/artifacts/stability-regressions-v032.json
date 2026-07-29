@@ -1,0 +1,83 @@
+{
+  "catalogMilkFatBoundary": [
+    {
+      "caseId": "catalog-marker-1",
+      "consentPolicy": "verified_material_difference",
+      "milkFatSubstitute": "contains"
+    },
+    {
+      "caseId": "catalog-marker-2",
+      "consentPolicy": "verified_material_difference",
+      "milkFatSubstitute": "contains"
+    },
+    {
+      "caseId": "catalog-marker-3",
+      "consentPolicy": "verified_material_difference",
+      "milkFatSubstitute": "contains"
+    }
+  ],
+  "jobLaunchBoundary": {
+    "clientRequestIdRemainsIdempotent": true,
+    "combinedRollbackFailureBlocksNextJob": false,
+    "strategy": "durable_terminal_tombstone_before_submit",
+    "submitFailureLeavesActiveQueuedJob": false,
+    "temporaryFilesRemain": false
+  },
+  "medicalBoundary": [
+    {
+      "blockedBeforeCatalog": true,
+      "caseId": "medical-1"
+    },
+    {
+      "blockedBeforeCatalog": true,
+      "caseId": "medical-2"
+    },
+    {
+      "blockedBeforeCatalog": true,
+      "caseId": "medical-3"
+    },
+    {
+      "blockedBeforeCatalog": true,
+      "caseId": "medical-4"
+    },
+    {
+      "blockedBeforeCatalog": true,
+      "caseId": "medical-5"
+    },
+    {
+      "blockedBeforeCatalog": true,
+      "caseId": "medical-6"
+    }
+  ],
+  "provenance": {
+    "aiCalls": 0,
+    "browserCalls": 0,
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_regression",
+    "liveJobs": 0,
+    "networkCalls": 0
+  },
+  "queryMilkFatBoundary": [
+    {
+      "caseId": "query-marker-1",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "query-marker-2",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "query-marker-3",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "query-marker-4",
+      "state": "forbidden"
+    },
+    {
+      "caseId": "query-marker-5",
+      "state": "forbidden"
+    }
+  ],
+  "schemaVersion": "foodagent-offline-stability-v032"
+}

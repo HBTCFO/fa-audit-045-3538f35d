@@ -1,0 +1,51 @@
+{
+  "checks": {
+    "externalEffects": {
+      "cdpCalls": 0,
+      "networkCalls": 0,
+      "realAiCalls": 0,
+      "subprocessCalls": 0
+    },
+    "providerAdvisoryCanRequireConsent": false,
+    "rawCandidateAdvisoryExported": false,
+    "selectedLineBlockedByProviderText": false,
+    "ultraPasteurizedConsentRequired": false,
+    "verifiedSzmzhConsentRequired": true
+  },
+  "fixtureProvenance": {
+    "aiCalls": 0,
+    "basis": "Обезличенные синтетические товары для проверки семантических групп; данные не являются свежим или одновременно полученным каталогом Купера.",
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_variant_fixture",
+    "networkCalls": 0,
+    "subprocessCalls": 0
+  },
+  "trustedProjection": {
+    "milkFatSubstitute": [
+      {
+        "code": "contains_milk_fat_substitute",
+        "consentRequired": true,
+        "severity": "material",
+        "source": "verified_domain",
+        "userDescription": "содержит заменитель молочного жира (СЗМЖ)"
+      }
+    ],
+    "ordinaryProviderAdvisory": [],
+    "pwaSummary": {
+      "consentRequiredLineCount": 0,
+      "productSubtotalRub": 149.9,
+      "selectedLineCount": 1,
+      "totalPackages": 1,
+      "unresolvedLineCount": 0
+    },
+    "ultraPasteurized": [
+      {
+        "code": "ultra_pasteurized_processing",
+        "consentRequired": false,
+        "severity": "notable",
+        "source": "verified_domain",
+        "userDescription": "ультрапастеризованное вместо обычного пастеризованного"
+      }
+    ]
+  }
+}

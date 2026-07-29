@@ -1,0 +1,54 @@
+{
+  "checks": {
+    "everyQuestionHasAtMostFourOptions": true,
+    "internalIdsAbsent": true,
+    "planV11Validated": true,
+    "providerProseAbsent": true,
+    "sameLineNotRefetched": true,
+    "sameLineNotRematched": true,
+    "twoSequentialQuestions": true
+  },
+  "execution": {
+    "catalogCalls": 1,
+    "cdpCalls": 0,
+    "networkCalls": 0,
+    "pipelineAiCallCount": 1,
+    "pipelineApiCallCount": 1,
+    "providerCalls": 1,
+    "realAiCalls": 0,
+    "retries": 0,
+    "subprocessCalls": 0
+  },
+  "fixtureProvenance": {
+    "aiCalls": 0,
+    "basis": "Обезличенные синтетические товары для проверки семантических групп; данные не являются свежим или одновременно полученным каталогом Купера.",
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_variant_fixture",
+    "networkCalls": 0,
+    "subprocessCalls": 0
+  },
+  "questions": [
+    {
+      "optionLabels": [
+        "Филе",
+        "Готовая рыба"
+      ],
+      "question": "В каком виде нужна рыба?"
+    },
+    {
+      "optionLabels": [
+        "Охлаждённая",
+        "Замороженная",
+        "Не имеет значения — выберите выгоднее"
+      ],
+      "question": "Какой способ хранения или приготовления нужен?"
+    }
+  ],
+  "result": {
+    "schemaVersion": "foodagent-pwa-basket-plan-v1.1",
+    "selectedLineCount": 1,
+    "status": "resolved",
+    "unresolvedLineCount": 0
+  },
+  "scenario": "fish_form_then_state_same_job"
+}

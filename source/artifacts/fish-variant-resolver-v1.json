@@ -1,0 +1,253 @@
+{
+  "checks": {
+    "allOfferIdsPreserved": true,
+    "pricesAbsentFromSemanticInput": true,
+    "promptStored": false,
+    "providerResponseStored": false,
+    "stableGroupIdsComputedByApplication": true
+  },
+  "fixtureKey": "fish",
+  "fixtureProvenance": {
+    "aiCalls": 0,
+    "basis": "Обезличенные синтетические товары для проверки семантических групп; данные не являются свежим или одновременно полученным каталогом Купера.",
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_variant_fixture",
+    "networkCalls": 0,
+    "subprocessCalls": 0
+  },
+  "resolution": {
+    "candidateAssignments": [
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "exact_match",
+        "groupId": "variant-c4f436460aed077b1436",
+        "offerId": "2401"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "acceptable_substitute",
+        "groupId": "variant-3d4e52e703dc8a80dc91",
+        "offerId": "2402"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "distant_alternative",
+        "groupId": "variant-895767419d8943c0a826",
+        "offerId": "2403"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "distant_alternative",
+        "groupId": "variant-24cbb27dd607c8803a8f",
+        "offerId": "2404"
+      }
+    ],
+    "clarification": null,
+    "confidence": 1.0,
+    "groupDifferences": [],
+    "groups": [
+      {
+        "differences": [],
+        "groupId": "variant-24cbb27dd607c8803a8f",
+        "label": "Солёная готовая рыба",
+        "memberOfferIds": [
+          "2404"
+        ]
+      },
+      {
+        "differences": [],
+        "groupId": "variant-3d4e52e703dc8a80dc91",
+        "label": "Замороженное филе",
+        "memberOfferIds": [
+          "2402"
+        ]
+      },
+      {
+        "differences": [],
+        "groupId": "variant-895767419d8943c0a826",
+        "label": "Копчёная готовая рыба",
+        "memberOfferIds": [
+          "2403"
+        ]
+      },
+      {
+        "differences": [],
+        "groupId": "variant-c4f436460aed077b1436",
+        "label": "Охлаждённое филе",
+        "memberOfferIds": [
+          "2401"
+        ]
+      }
+    ],
+    "policyVersion": "product-variant-resolver-v1.6",
+    "productFamily": "рыба",
+    "reasonCodes": [
+      "explicit_variant_selected_by_application"
+    ],
+    "selectedGroupId": "variant-c4f436460aed077b1436",
+    "status": "resolved",
+    "userExplanation": null
+  },
+  "semanticInput": {
+    "candidates": [
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "exact_match",
+        "name": "Форель охлаждённая филе 400 г",
+        "normalizedQuantity": {
+          "quantity": 0.4,
+          "unit": "kilogram"
+        },
+        "offerId": "2401",
+        "volumeFromNameRaw": "400 г",
+        "volumeRaw": "400 г"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "acceptable_substitute",
+        "name": "Минтай замороженный филе 600 г",
+        "normalizedQuantity": {
+          "quantity": 0.6,
+          "unit": "kilogram"
+        },
+        "offerId": "2402",
+        "volumeFromNameRaw": "600 г",
+        "volumeRaw": "600 г"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "distant_alternative",
+        "name": "Скумбрия горячего копчения 300 г",
+        "normalizedQuantity": {
+          "quantity": 0.3,
+          "unit": "kilogram"
+        },
+        "offerId": "2403",
+        "volumeFromNameRaw": "300 г",
+        "volumeRaw": "300 г"
+      },
+      {
+        "candidateSignals": {
+          "baked": false,
+          "childAgeRestriction": null,
+          "childProduct": false,
+          "fatPercent": null,
+          "lactoseFree": false,
+          "milkFatSubstitute": "unknown",
+          "processingMethod": "unknown",
+          "productVariant": [],
+          "rawMarkers": [],
+          "signalWarnings": [],
+          "vitaminEnriched": false
+        },
+        "classification": "distant_alternative",
+        "name": "Сельдь солёная филе 250 г",
+        "normalizedQuantity": {
+          "quantity": 0.25,
+          "unit": "kilogram"
+        },
+        "offerId": "2404",
+        "volumeFromNameRaw": "250 г",
+        "volumeRaw": "250 г"
+      }
+    ],
+    "shoppingIntent": {
+      "clarificationNeeded": false,
+      "clarificationQuestion": null,
+      "explicitAttributes": [
+        "охлаждённая"
+      ],
+      "interpretationConfidence": 0.98,
+      "originalQuery": "рыба охлаждённая",
+      "preferences": [],
+      "productType": "рыба",
+      "requestedQuantity": null,
+      "safetyConstraints": [],
+      "substitutionPolicy": "unspecified"
+    }
+  }
+}

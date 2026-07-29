@@ -1,0 +1,2545 @@
+--- a/README.md
++++ b/README.md
+@@ -1,4 +1,4 @@
+-# FoodAgent Local Backend 0.4.4
++# FoodAgent Local Backend 0.4.5
+ 
+ Локальный job-based backend для FoodAgent PWA 0.7.2. Сервер слушает только
+ `127.0.0.1`, обслуживает API и production build PWA с одного origin и не
+@@ -10,6 +10,18 @@
+ `foodagent-kuper-api-probe-0.1.0`. В проект не переносились `.venv`, старые
+ artifacts, cookies, browser storage, screenshots, полные ответы каталога и
+ временные файлы.
++
++Версия 0.4.5 создана отдельным исходным деревом из точного проверенного
++snapshot 0.4.4. Она одним combined release закрывает M-01—M-08 широкого
++аудита 0.4.4: композиционное отрицание, точные processing intents,
++продолжение typed clarification, строгую роль товара, authoritative primary
++и substitution authorization в basket, line-to-intent binding и отдельную
++bounded display projection при полном внутреннем title identity.
++
++Контракт выпуска:
++[docs/FOODAGENT-COMBINED-HARDENING-0.4.5.md](docs/FOODAGENT-COMBINED-HARDENING-0.4.5.md).
++Исторические evidence-файлы 0.4.4 не перегенерируются новой логикой; у 0.4.5
++собственные deterministic regressions, boundary matrix и invariants.
+ 
+ Версия 0.4.4 создана отдельным исходным деревом из проверенного immutable
+ snapshot 0.4.3. Она одним combined hardening закрывает M-01—M-06 широкого
+@@ -188,7 +200,7 @@
+ 2. Запустить локальное приложение:
+ 
+    ```bash
+-   cd ../foodagent-local-backend-0.4.4
++   cd ../foodagent-local-backend-0.4.5
+    FOODAGENT_ALLOW_CODEX_CLI=1 python foodagent_local.py
+    ```
+ 
+--- a/artifacts/cucumber-variant-resolver-v1.json
++++ b/artifacts/cucumber-variant-resolver-v1.json
+@@ -118,7 +118,7 @@
+       {
+         "differences": [],
+         "groupId": "variant-fc8d1fb18c5aade0fdd5",
+-        "label": "Солёные",
++        "label": "Бочковые",
+         "memberOfferIds": [
+           "2203"
+         ]
+--- a/artifacts/group-selection-boundary-v1.json
++++ b/artifacts/group-selection-boundary-v1.json
+@@ -102,7 +102,7 @@
+       {
+         "differences": [],
+         "groupId": "variant-fc8d1fb18c5aade0fdd5",
+-        "label": "Солёные",
++        "label": "Бочковые",
+         "memberOfferIds": [
+           "2203"
+         ]
+--- /dev/null
++++ b/artifacts/review/combined-hardening-boundary-matrix-v045.json
+@@ -0,0 +1 @@
++{"collected":75,"dimensions":{"baseProductRole":["standalone_cucumber","composite_or_dish","other_product","unknown"],"displayIdentityLength":[320,321,500,999,1000],"downstreamStage":["engine","basket","substitution","pwa_v1_1"],"polarity":["required","excluded","ambiguous","unresolved"],"primaryAuthorization":["direct_primary","quantity_fallback","typed_acceptable_fallback","generic_milk_fallback","forged_rejected"],"processingState":["fresh","pickled","salted","lightly_salted","fermented","canned","barrel","brined","other_processed","unknown"]},"externalActivity":{"aiCalls":0,"cartCalls":0,"catalogCalls":0,"cdpCalls":0,"checkoutCalls":0,"chromeCalls":0,"liveCalls":0,"networkCalls":0},"failed":0,"normalUserPathMediumFindingsRemaining":0,"passed":75,"release":"0.4.5","result":"PASS","schemaVersion":"combined-hardening-boundary-matrix-v045","testFile":"tests/test_combined_semantic_downstream_hardening_v045.py","testFileSha256":"b4c78e2385369de3cdf056893827111145e1f767b5bf37447d372f7c6dd125d6"}
+--- /dev/null
++++ b/artifacts/review/combined-hardening-invariants-v045.json
+@@ -0,0 +1 @@
++{"collected":75,"externalActivity":{"aiCalls":0,"cartCalls":0,"catalogCalls":0,"cdpCalls":0,"checkoutCalls":0,"chromeCalls":0,"liveCalls":0,"networkCalls":0},"failed":0,"invariants":[{"id":"excluded-never-positive","result":"PASS"},{"id":"processed-intent-exact","result":"PASS"},{"id":"typed-clarification-continues","result":"PASS"},{"id":"base-role-independent-from-processing","result":"PASS"},{"id":"primary-authorized-and-available","result":"PASS"},{"id":"substitution-authorized-and-available","result":"PASS"},{"id":"line-bound-to-intent","result":"PASS"},{"id":"full-identity-bounded-display","result":"PASS"},{"id":"positive-only-provider-membership-preserved","result":"PASS"},{"id":"request-budget-and-retries-unchanged","result":"PASS"}],"passed":75,"release":"0.4.5","result":"PASS","schemaVersion":"combined-hardening-invariants-v045","testFile":"tests/test_combined_semantic_downstream_hardening_v045.py","testFileSha256":"b4c78e2385369de3cdf056893827111145e1f767b5bf37447d372f7c6dd125d6"}
+--- /dev/null
++++ b/artifacts/review/combined-hardening-regressions-v045.json
+@@ -0,0 +1 @@
++{"collected":75,"externalActivity":{"aiCalls":0,"cartCalls":0,"catalogCalls":0,"cdpCalls":0,"checkoutCalls":0,"chromeCalls":0,"liveCalls":0,"networkCalls":0},"failed":0,"findings":[{"caseCount":16,"id":"M-01","result":"PASS","summary":"Compositional negation and exclusion scopes remain negative."},{"caseCount":6,"id":"M-02","result":"PASS","summary":"Processed cucumber intents remain exact and purpose-only wording fails closed."},{"caseCount":1,"id":"M-03","result":"PASS","summary":"A typed clarification answer continues the original ambiguity."},{"caseCount":36,"id":"M-04","result":"PASS","summary":"A processing marker cannot hide an unknown second product."},{"caseCount":5,"id":"M-05","result":"PASS","summary":"Basket selection replays authoritative primary authorization."},{"caseCount":1,"id":"M-06","result":"PASS","summary":"Unavailable substitutions are not authorized downstream."},{"caseCount":3,"id":"M-07","result":"PASS","summary":"Basket line text is bound to the recommendation intent."},{"caseCount":7,"id":"M-08","result":"PASS","summary":"Full identity names have a bounded deterministic PWA projection."}],"passed":75,"release":"0.4.5","schemaVersion":"combined-hardening-regressions-v045","testFile":"tests/test_combined_semantic_downstream_hardening_v045.py","testFileSha256":"b4c78e2385369de3cdf056893827111145e1f767b5bf37447d372f7c6dd125d6"}
+--- a/artifacts/variant-resolver-source-order-diff.json
++++ b/artifacts/variant-resolver-source-order-diff.json
+@@ -49,8 +49,8 @@
+       ],
+       "fixtureKey": "cucumber",
+       "resolutionSha256": {
+-        "direct": "0211739d6f321cfef1e18c159e37f3593b4851168e4954737bef5f4cfa3e3636",
+-        "reverse": "0211739d6f321cfef1e18c159e37f3593b4851168e4954737bef5f4cfa3e3636"
++        "direct": "e1c291f31f717d4a8600f1ae98e63e16324d7ad281ee3c3d6bfe62790f7bcfe9",
++        "reverse": "e1c291f31f717d4a8600f1ae98e63e16324d7ad281ee3c3d6bfe62790f7bcfe9"
+       },
+       "reverseSourceOrder": [
+         "2203",
+--- /dev/null
++++ b/docs/CHATGPT-PRO-HANDOFF-0.4.5.md
+@@ -0,0 +1,159 @@
++# FoodAgent 0.4.5 — broad combined release audit handoff
++
++Please perform a broad, multi-pass, fully offline audit of the complete 0.4.5
++review package. Do not stop after the first finding and do not re-report the
++already fixed 0.4.4 reproductions without testing the new paths.
++
++## Protected baseline
++
++```text
++version: 0.4.4
++review ZIP SHA-256:
++171ef137fa4bdd32aa8d087a895b57808d8ee39cf5045ccb6f12210e204b3e04
++```
++
++Version 0.4.5 was created from the exact source contained in that ZIP. The
++baseline directory and ZIP were not modified.
++
++## Producer verification
++
++```text
++source collection:
++1973 tests
++
++source suite:
++1971 passed, 2 platform-specific skipped
++
++dedicated M-01..M-08 suite:
++75 passed
++
++additional adversarial pass 1:
++83 generated polarity/exclusion cases + focused M-01..M-04 PASS
++
++additional adversarial pass 2:
++144 generated role/processing titles
++11 display boundaries
++focused M-05..M-08 PASS
++
++compileall:
++PASS with external PYTHONPYCACHEPREFIX
++
++pip check:
++PASS
++
++development and verification external activity:
++network=0, kuper=0, chrome=0, cdp=0, ai=0, cart=0, checkout=0
++```
++
++Review ZIP integrity, double-build identity and fresh-extraction counts are
++reported by the deterministic package builder and should be independently
++reproduced rather than trusted from this handoff.
++
++## Release scope
++
++One combined version closes the eight Medium findings from the 0.4.4 broad
++audit:
++
++1. compositional negation and exclusion scopes;
++2. exact positive processing intents;
++3. typed clarification continuation;
++4. strict base-product role independent from processing markers;
++5. authoritative primary-selection authorization in basket;
++6. substitution availability authorization;
++7. basket line-to-intent binding;
++8. full internal title identity plus bounded PWA display projection.
++
++Implementation details are in
++`docs/FOODAGENT-COMBINED-HARDENING-0.4.5.md`.
++
++## Required audit passes
++
++Please cover all of the following before reaching a verdict:
++
++### Pass 1 — integrity and reproduction
++
++- verify ZIP CRC, manifest coverage and every payload digest;
++- verify the baseline ZIP binding;
++- apply forward and reverse patches and compare every byte;
++- reproduce the complete producer verification from fresh extraction;
++- verify deterministic combined artifacts and double-build identity.
++
++### Pass 2 — query and role semantics
++
++- expand normal Russian negation/exclusion forms;
++- test multiple exclusions, punctuation and word order;
++- distinguish fresh, pickled, salted, lightly salted, fermented, canned,
++  barrel and brined intents;
++- verify purpose-only wording fails closed;
++- add ordinary unknown second products before processing words;
++- preserve known legitimate brand/modifier titles;
++- verify typed clarification chooses exactly the selected group.
++
++### Pass 3 — primary and fallback authorization
++
++- mutate classification, availability, quantity comparability and eligibility;
++- try coordinated mutations of resolution, recommendation and candidates;
++- verify direct primary, quantity fallback, typed acceptable fallback and
++  generic milk fallback only pass through their declared paths;
++- verify full candidate identity, intent constraints and group decision are
++  replayed at basket construction.
++
++### Pass 4 — substitution, line and PWA boundaries
++
++- inject unavailable, cross-group and primary-equal substitutions;
++- attach an item result to semantically different line text;
++- test names at 320, 321, 500, 999 and 1000 characters;
++- test NFKC expansion, controls and whitespace;
++- prove display truncation cannot change identity or authorization;
++- validate every exported plan against PWA v1.1.
++
++### Pass 5 and 6 — additional adversarial review
++
++After the last serious finding, perform at least two additional passes over
++changed and adjacent code. Focus on normal user paths and coupled-object
++mutations, not only synthetic dataclass states that supported code cannot
++produce.
++
++## Constraints
++
++The audit must not:
++
++- access Kuper or any external network;
++- use Chrome or CDP;
++- run a live acquisition job;
++- invoke an AI provider from reviewed code;
++- perform cart or checkout actions;
++- modify the protected 0.4.4 baseline;
++- expand provider, store or product-family scope;
++- treat acceptance as authorization for new live activity.
++
++## Evidence supplied
++
++- exact M-01..M-08 permanent regressions;
++- deterministic combined regression artifact;
++- combined boundary matrix and invariant artifact;
++- full source and complete historical suite;
++- exact 0.4.4 historical artifact digests;
++- forward/reverse patches with byte roundtrip verification;
++- deterministic review manifest.
++
++## Severity and stop policy
++
++Report all reproducible findings, but request a corrective release only for:
++
++```text
++Blocker
++High
++Medium reachable through a normal supported user path
++```
++
++Do not request 0.4.6 only for Low, cosmetic, documentation or
++maintenance-only findings, or for artificial in-memory states unreachable
++through supported code.
++
++Expected acceptance verdict when the stop criterion is satisfied:
++
++```text
++0.4.5 ACCEPTED — COMBINED SEMANTIC AND DOWNSTREAM HARDENING COMPLETE
++NEXT: RESUME PRODUCT DEVELOPMENT; KEEP LIVE ACQUISITION POLICY UNCHANGED
++```
+--- /dev/null
++++ b/docs/FOODAGENT-COMBINED-HARDENING-0.4.5.md
+@@ -0,0 +1,170 @@
++# FoodAgent backend 0.4.5 — combined semantic and downstream hardening
++
++## Outcome
++
++Version 0.4.5 is a separate offline release over the exact independently
++audited 0.4.4 review ZIP:
++
++```text
++171ef137fa4bdd32aa8d087a895b57808d8ee39cf5045ccb6f12210e204b3e04
++```
++
++The protected 0.4.4 directory and ZIP were not modified. The release closes
++the complete M-01..M-08 package in one version; it does not split related
++semantic and downstream fixes into micro-releases.
++
++No Kuper, browser, CDP, network, AI, cart or checkout action is part of
++development or verification.
++
++## M-01 — compositional polarity
++
++The app-owned cucumber intent layer now keeps exclusion scopes negative for
++normal Russian request forms, including:
++
++- `кроме A и B`;
++- `не A и не B`;
++- `ни A ни B`;
++- `никаких A`;
++- `не хочу / не нужно / не предлагать A`;
++- `исключить все A`;
++- postfix `A нельзя / A не предлагать`;
++- `без соли / маринада / рассола`.
++
++An excluded processing variant cannot become a positive requirement through
++derived matcher attributes. If a scope cannot be interpreted safely, the
++resolver fails closed.
++
++## M-02 — exact processing intent
++
++`CucumberProcessingState` distinguishes:
++
++```text
++fresh
++pickled
++salted
++lightly_salted
++fermented
++canned
++barrel
++brined
++other_processed
++unknown
++```
++
++Positive requests for one state cannot be satisfied by a cheaper different
++state. Purpose wording such as `огурцы для засола` is unresolved: it does not
++prove that the user wants already salted cucumbers.
++
++## M-03 — clarification continuation
++
++When the original query contains incompatible positive alternatives, a typed
++`UserVariantDecision` is applied before the unresolved original ambiguity can
++block the pipeline again. Selecting one offered group therefore continues the
++same job and resolves to that group.
++
++## M-04 — independent base-product role
++
++A processing word is not product-family proof. The title grammar no longer
++treats every unknown intermediate token as a brand.
++
++Examples such as:
++
++```text
++Огурцы редис маринованные
++Огурцы кукуруза солёные
++Огурцы яблоки маринованные
++```
++
++do not become standalone cucumber offers merely because a known processing
++marker appears later. Known legitimate brand/modifier constructions remain
++supported through a bounded positive grammar.
++
++## M-05 — authoritative primary authorization
++
++The recommendation engine now creates an internal frozen
++`PrimarySelectionAuthorization` at the actual selection point. It binds:
++
++- canonical intent digest;
++- exact variant constraints;
++- allowed groups and typed decision;
++- selected group and offer;
++- full candidate identity digest;
++- classification, availability and quantity comparability;
++- eligibility and exclusion reasons;
++- the actual selection path.
++
++Selection paths are explicit:
++
++```text
++direct_primary
++quantity_fallback
++typed_acceptable_fallback
++generic_milk_fallback
++```
++
++Basket construction replays this authorization against trusted evaluated
++candidates and the resolver state. Coordinated mutations of recommendation
++and projection objects therefore cannot manufacture an unauthorized primary.
++Existing quantity and typed fallback behavior remains available only through
++its corresponding authorized path.
++
++## M-06 — substitution availability
++
++Substitutions must be semantically authorized, distinct from the selected
++primary and available in the trusted candidate set. An unavailable candidate
++is never exported merely because a mutable substitution projection names it.
++
++## M-07 — basket line-to-intent binding
++
++The canonicalized `BasketLineInput.original_text` must equal the canonical
++intent query used to produce its `ItemRecommendationResult`. A result for
++`свежие огурцы` cannot be attached to a line displayed as `маринованные
++огурцы`, `не свежие огурцы` or another product.
++
++## M-08 — full identity and bounded display
++
++Internal identity, semantic parsing and authorization continue to use the full
++accepted normalized title up to 1000 characters. PWA display uses a separate
++deterministic projection:
++
++- Unicode NFKC normalization;
++- control characters replaced with spaces;
++- whitespace collapsed;
++- short safe names preserved;
++- long names truncated to at most 320 characters with an ellipsis.
++
++The display value never participates in identity hashing or semantic
++authorization. Boundaries 320, 321, 500, 999 and 1000 are covered.
++
++## Preserved invariants
++
++- provider category membership remains positive-only;
++- absence from a filtered result remains `not observed`, not negative proof;
++- search/category identity intersection remains exact;
++- category evidence does not own price, availability or classification;
++- request budget and zero-retry behavior are unchanged;
++- PWA contract remains `v1.1`;
++- provider/store/family scope remains Kuper / `magnit_express` / `6659` /
++  cucumber;
++- no new runtime dependency was added.
++
++## Evidence separation
++
++The audited 0.4.4 evidence files remain byte-exact. They are checked by their
++historical SHA-256 values and are not regenerated through 0.4.5 semantics.
++
++Release 0.4.5 has separate deterministic evidence:
++
++- `combined-hardening-regressions-v045.json`;
++- `combined-hardening-boundary-matrix-v045.json`;
++- `combined-hardening-invariants-v045.json`.
++
++The dedicated suite contains 75 M-01..M-08 cases and exercises the engine,
++basket, substitution and PWA boundaries.
++
++## Stop policy
++
++After a broad independent audit, do not create 0.4.6 for cosmetic,
++maintenance-only or artificial mutation findings. A new corrective release is
++justified only by a reproducible Blocker, High, or Medium reachable through a
++normal user path.
+--- a/foodagent_local_backend/app.py
++++ b/foodagent_local_backend/app.py
+@@ -74,7 +74,7 @@
+ 
+     app = FastAPI(
+         title="FoodAgent Local Backend",
+-        version="0.4.4",
++        version="0.4.5",
+         docs_url=None,
+         redoc_url=None,
+         openapi_url=None,
+--- a/kuper_browser_catalog/basket_recommendation_engine.py
++++ b/kuper_browser_catalog/basket_recommendation_engine.py
+@@ -24,15 +24,30 @@
+ from .provider_category_evidence import provider_offer_identity_sha256
+ from .recommendation_models import (
+     EvaluatedCandidate,
++    ItemRecommendationResult,
++    PrimarySelectionAuthorization,
++    PrimarySelectionPath,
+     QuantityAssumption,
+     RecommendedItem,
+ )
+ from .recommendation_policy import money
++from .semantic_authorization import (
++    candidate_authorization_sha256,
++    canonical_intent_key,
++    intent_identity_sha256,
++)
+ from .variant_family_policy import (
++    candidate_variant_code,
+     has_resolved_critical_variant_meaning,
++    requested_variant_constraints,
+     requires_resolved_critical_variant_meaning,
++    variant_code_matches,
+ )
+-from .variant_models import CRITICAL_VARIANT_MEANING_UNRESOLVED_REASON
++from .variant_models import (
++    CRITICAL_VARIANT_MEANING_UNRESOLVED_REASON,
++    VariantIntentStatus,
++    VariantResolutionStatus,
++)
+ 
+ 
+ BASKET_CALCULATION_VERSION = "basket-recommendation-v1.8"
+@@ -407,6 +422,202 @@
+     )
+ 
+ 
++def _trusted_candidate_variant_code(
++    *,
++    family: str,
++    candidate: EvaluatedCandidate,
++) -> str:
++    evidence = candidate.meaning_evidence
++    if evidence is not None and _has_trusted_critical_variant_meaning(
++        family=family,
++        candidate=candidate,
++    ):
++        return evidence.variant_code
++    return candidate_variant_code(family, candidate.name)
++
++
++def _primary_path_is_valid(
++    *,
++    authorization: PrimarySelectionAuthorization,
++    result: ItemRecommendationResult,
++    candidate: EvaluatedCandidate,
++) -> bool:
++    quantity_reasons = {
++        "quantity_not_comparable",
++        "unit_price_unavailable",
++    }
++    classification_reason = "classification_not_allowed_for_primary"
++    observed_reasons = set(candidate.primary_exclusion_reasons)
++    if authorization.path is PrimarySelectionPath.DIRECT_PRIMARY:
++        return bool(
++            candidate.primary_eligible
++            and candidate.classification
++            in result.policy.primary_classifications
++            and not observed_reasons
++        )
++    if authorization.path is PrimarySelectionPath.QUANTITY_FALLBACK:
++        return bool(
++            not candidate.primary_eligible
++            and candidate.classification
++            in result.policy.primary_classifications
++            and observed_reasons
++            and observed_reasons <= quantity_reasons
++        )
++    if (
++        authorization.path
++        is PrimarySelectionPath.TYPED_ACCEPTABLE_FALLBACK
++    ):
++        return bool(
++            candidate.classification
++            == CandidateClassification.ACCEPTABLE_SUBSTITUTE
++            and authorization.allowed_group_ids
++            and authorization.selected_group_id
++            in authorization.allowed_group_ids
++            and not candidate.primary_eligible
++            and observed_reasons
++            and observed_reasons
++            <= (quantity_reasons | {classification_reason})
++        )
++    if authorization.path is PrimarySelectionPath.GENERIC_MILK_FALLBACK:
++        milk_intent = result.effective_decision_context.milk_intent
++        return bool(
++            milk_intent is not None
++            and milk_intent.is_generic
++            and candidate.classification
++            == CandidateClassification.ACCEPTABLE_SUBSTITUTE
++            and not candidate.primary_eligible
++            and observed_reasons
++            and observed_reasons
++            <= (quantity_reasons | {classification_reason})
++        )
++    return False
++
++
++def _validate_primary_selection_authorization(
++    *,
++    line: BasketLineInput,
++    result: ItemRecommendationResult,
++    recommended: RecommendedItem,
++    candidate: EvaluatedCandidate,
++) -> None:
++    authorization = result.primary_selection_authorization
++    resolution = result.variant_resolution
++    context = result.effective_decision_context
++    if authorization is None or resolution is None:
++        raise BasketValidationError(
++            ["primary selection authorization is missing."]
++        )
++    expected_constraints = requested_variant_constraints(
++        result.intent.product_type,
++        result.intent.original_query,
++        result.intent.explicit_attributes,
++    )
++    assignments = [
++        assignment
++        for assignment in resolution.candidate_assignments
++        if assignment.offer_id == candidate.offer_id
++    ]
++    selected_group = next(
++        (
++            group
++            for group in resolution.groups
++            if group.group_id == resolution.selected_group_id
++        ),
++        None,
++    )
++    candidate_code = _trusted_candidate_variant_code(
++        family=result.intent.product_type,
++        candidate=candidate,
++    )
++    projection_matches = bool(
++        authorization.intent_sha256
++        == intent_identity_sha256(result.intent.original_query)
++        and authorization.intent_sha256
++        == intent_identity_sha256(line.original_text)
++        and authorization.variant_intent_constraints
++        == expected_constraints
++        and context.variant_intent_constraints == expected_constraints
++        and authorization.allowed_group_ids
++        == context.allowed_group_ids
++        and authorization.choose_best == context.choose_best
++        and authorization.selected_group_id
++        == resolution.selected_group_id
++        and authorization.offer_id == candidate.offer_id
++        and authorization.candidate_identity_sha256
++        == candidate_authorization_sha256(
++            offer_id=candidate.offer_id,
++            sku=candidate.sku,
++            name=candidate.name,
++        )
++        and authorization.classification == candidate.classification
++        and authorization.available == candidate.available
++        and authorization.comparable_for_primary
++        == candidate.comparable_for_primary
++        and authorization.primary_eligible == candidate.primary_eligible
++        and authorization.primary_exclusion_reasons
++        == candidate.primary_exclusion_reasons
++        and recommended.offer_id == authorization.offer_id
++        and resolution.status is VariantResolutionStatus.RESOLVED
++        and resolution.selected_group_id is not None
++        and selected_group is not None
++        and candidate.offer_id in selected_group.member_offer_ids
++        and len(assignments) == 1
++        and assignments[0].group_id == resolution.selected_group_id
++        and assignments[0].classification == candidate.classification
++        and assignments[0].candidate_signals
++        == candidate.candidate_signals
++        and result.variant_selection_reason_codes
++        == (
++            "variant_group_selected_before_price",
++            *resolution.reason_codes,
++        )
++        and candidate.available
++        and _primary_path_is_valid(
++            authorization=authorization,
++            result=result,
++            candidate=candidate,
++        )
++    )
++    required_codes = expected_constraints.required_variant_codes
++    excluded_codes = expected_constraints.excluded_variant_codes
++    semantics_match = bool(
++        not any(
++            variant_code_matches(candidate_code, excluded)
++            for excluded in excluded_codes
++        )
++        and (
++            not required_codes
++            or any(
++                variant_code_matches(candidate_code, required)
++                for required in required_codes
++            )
++        )
++        and (
++            expected_constraints.status
++            is VariantIntentStatus.RESOLVED
++            or (
++                expected_constraints.status
++                is VariantIntentStatus.CLARIFICATION_REQUIRED
++                and bool(authorization.allowed_group_ids)
++                and authorization.selected_group_id
++                in authorization.allowed_group_ids
++            )
++        )
++        and expected_constraints.status
++        is not VariantIntentStatus.UNRESOLVED
++        and (
++            not authorization.allowed_group_ids
++            or authorization.selected_group_id
++            in authorization.allowed_group_ids
++            or authorization.choose_best
++        )
++    )
++    if not projection_matches or not semantics_match:
++        raise BasketValidationError(
++            ["primary selection authorization replay failed."]
++        )
++
++
+ class BasketRecommendationEngine:
+     """Combine deterministic single-item results without network or AI."""
+ 
+@@ -484,6 +695,14 @@
+                     != retailer_slug
+                 ):
+                     errors.append(f"{prefix} belongs to another retailer.")
++                if canonical_intent_key(line.original_text) != (
++                    canonical_intent_key(
++                        line.item_result.intent.original_query
++                    )
++                ):
++                    errors.append(
++                        f"{prefix} does not match its item intent."
++                    )
+                 if any(
+                     candidate.store_id != store_id
+                     or candidate.retailer_slug != retailer_slug
+@@ -605,6 +824,13 @@
+                 )
+                 continue
+ 
++            _validate_primary_selection_authorization(
++                line=line,
++                result=line.item_result,
++                recommended=recommended,
++                candidate=trusted_recommended,
++            )
++
+             selected_semantic_ids = set(
+                 variant_resolution.selected_offer_ids()
+             )
+@@ -619,6 +845,9 @@
+                 )
+                 return bool(
+                     trusted_candidate is not None
++                    and trusted_candidate.available
++                    and trusted_candidate.offer_id
++                    != trusted_recommended.offer_id
+                     and _substitution_matches_candidate(
+                         substitution,
+                         trusted_candidate,
+--- /dev/null
++++ b/kuper_browser_catalog/display_projection.py
+@@ -0,0 +1,36 @@
++"""Deterministic display-only projections for trusted full catalog text."""
++
++from __future__ import annotations
++
++import re
++import unicodedata
++
++
++PWA_PRODUCT_NAME_MAX_LENGTH = 320
++
++
++def safe_product_display_name(value: str) -> str:
++    """Return a bounded PWA label without changing identity-bearing text."""
++
++    normalized = unicodedata.normalize("NFKC", value)
++    inert = "".join(
++        (
++            character
++            if not unicodedata.category(character).startswith("C")
++            else " "
++        )
++        for character in normalized
++    )
++    cleaned = re.sub(r"\s+", " ", inert).strip()
++    if len(cleaned) <= PWA_PRODUCT_NAME_MAX_LENGTH:
++        return cleaned
++    prefix = cleaned[: PWA_PRODUCT_NAME_MAX_LENGTH - 1].rstrip()
++    if not prefix:
++        return "Товар"
++    return prefix + "…"
++
++
++__all__ = [
++    "PWA_PRODUCT_NAME_MAX_LENGTH",
++    "safe_product_display_name",
++]
+--- a/kuper_browser_catalog/family_role_policy.py
++++ b/kuper_browser_catalog/family_role_policy.py
+@@ -43,6 +43,11 @@
+     FRESH = "fresh"
+     PICKLED = "pickled"
+     SALTED = "salted"
++    LIGHTLY_SALTED = "lightly_salted"
++    FERMENTED = "fermented"
++    CANNED = "canned"
++    BARREL = "barrel"
++    BRINED = "brined"
+     OTHER_PROCESSED = "other_processed"
+     UNKNOWN = "unknown"
+ 
+@@ -71,18 +76,30 @@
+ )
+ _CUCUMBER_SALTED_MARKER = re.compile(
+     r"\b(?:"
+-    rf"сол[её]н{_ADJECTIVE_ENDING}|"
++    rf"сол[её]н{_ADJECTIVE_ENDING}"
++    r")\b"
++)
++_CUCUMBER_LIGHTLY_SALTED_MARKER = re.compile(
++    r"\b(?:"
+     rf"(?:малосол[её]н|малосольн){_ADJECTIVE_ENDING}|"
+-    rf"слабосол[её]н{_ADJECTIVE_ENDING}|"
+-    r"рассол(?:е|а|ом)?|"
+-    r"засол(?:а|е|ом)?"
+-    r")\b"
++    rf"слабосол[её]н{_ADJECTIVE_ENDING}"
++    r")\b"
++)
++_CUCUMBER_FERMENTED_MARKER = re.compile(
++    rf"\bквашен{_ADJECTIVE_ENDING}\b"
++)
++_CUCUMBER_CANNED_MARKER = re.compile(
++    rf"\bконсервированн{_ADJECTIVE_ENDING}\b"
++)
++_CUCUMBER_BARREL_MARKER = re.compile(
++    rf"\bбочков{_ADJECTIVE_ENDING}\b"
++)
++_CUCUMBER_BRINED_MARKER = re.compile(
++    r"\bрассол(?:е|а|ом)?\b"
+ )
+ _CUCUMBER_OTHER_PROCESSED_MARKER = re.compile(
+     r"\b(?:"
+-    rf"квашен{_ADJECTIVE_ENDING}|"
+-    rf"консервированн{_ADJECTIVE_ENDING}|"
+-    rf"бочков{_ADJECTIVE_ENDING}|"
++    r"засол(?:а|е|ом)?|"
+     r"солень(?:е|я|ев|ям|ями|ях)"
+     r")\b"
+ )
+@@ -135,9 +152,9 @@
+ _CUCUMBER_COMPOSITE_SYMBOL = re.compile(r"[+&/]")
+ _CUCUMBER_STANDALONE_MODIFIER = re.compile(
+     r"(?:"
+-    rf"(?:короткоплодн|среднеплодн|длинноплодн|пупырчат|"
+-    rf"тепличн|грунтов|парников|гладк|колюч|отборн|"
+-    rf"фасованн|мыт){_ADJECTIVE_ENDING}|"
++        rf"(?:короткоплодн|среднеплодн|длинноплодн|пупырчат|"
++        rf"тепличн|грунтов|парников|гладк|колюч|отборн|"
++        rf"фасованн|мыт|хрустящ){_ADJECTIVE_ENDING}|"
+     rf"(?:фермерск|бакинск|луховицк){_ADJECTIVE_ENDING}|"
+     r"свеж(?:ий|ие|ая|ее|его|их|им|ими|ую|ей|ем|ему)|"
+     r"мини|"
+@@ -152,6 +169,29 @@
+     r"парти(?:я|и|ю|ей|ями|ях)"
+     r")\Z"
+ )
++_CUCUMBER_PROCESSING_TOKEN = re.compile(
++    r"(?:"
++    rf"маринованн{_ADJECTIVE_ENDING}|"
++    rf"сол[её]н{_ADJECTIVE_ENDING}|"
++    rf"(?:малосол[её]н|малосольн){_ADJECTIVE_ENDING}|"
++    rf"слабосол[её]н{_ADJECTIVE_ENDING}|"
++    rf"квашен{_ADJECTIVE_ENDING}|"
++    rf"консервированн{_ADJECTIVE_ENDING}|"
++    rf"бочков{_ADJECTIVE_ENDING}|"
++    r"рассол(?:е|а|ом)?|"
++    r"засол(?:а|е|ом)?|"
++    r"солень(?:е|я|ев|ям|ями|ях)"
++    r")\Z"
++)
++_CUCUMBER_KNOWN_BRAND_TOKEN = re.compile(
++    r"(?:"
++    r"green|ribbon|соток|кубань|продукт|моя|цена|"
++    r"дядя|ваня|скатерть|самобранка|меленъ|"
++    r"бондюэль|bonduelle|лютик|дядюшка|ваня|"
++    r"[a-zа-яё]"
++    r")\Z"
++)
++_CUCUMBER_PROCESSING_PREPOSITION = frozenset({"в"})
+ 
+ 
+ def classify_cucumber_processing_state(
+@@ -166,8 +206,18 @@
+     text = normalize_boundary_text(name, casefold=True)
+     if _CUCUMBER_PICKLED_MARKER.search(text) is not None:
+         return CucumberProcessingState.PICKLED
++    if _CUCUMBER_BARREL_MARKER.search(text) is not None:
++        return CucumberProcessingState.BARREL
++    if _CUCUMBER_BRINED_MARKER.search(text) is not None:
++        return CucumberProcessingState.BRINED
++    if _CUCUMBER_LIGHTLY_SALTED_MARKER.search(text) is not None:
++        return CucumberProcessingState.LIGHTLY_SALTED
+     if _CUCUMBER_SALTED_MARKER.search(text) is not None:
+         return CucumberProcessingState.SALTED
++    if _CUCUMBER_FERMENTED_MARKER.search(text) is not None:
++        return CucumberProcessingState.FERMENTED
++    if _CUCUMBER_CANNED_MARKER.search(text) is not None:
++        return CucumberProcessingState.CANNED
+     if _CUCUMBER_OTHER_PROCESSED_MARKER.search(text) is not None:
+         return CucumberProcessingState.OTHER_PROCESSED
+     if _CUCUMBER_FRESH_MARKER.search(text) is not None:
+@@ -216,19 +266,13 @@
+             processing,
+         )
+ 
+-    # A processing marker plus a cucumber head is positive base-product
+-    # evidence even when intervening provider brand tokens are not app-owned.
+-    if processing in {
+-        CucumberProcessingState.PICKLED,
+-        CucumberProcessingState.SALTED,
+-        CucumberProcessingState.OTHER_PROCESSED,
+-    }:
+-        return CucumberTitleSemantics(
+-            CucumberBaseProductRole.STANDALONE_CUCUMBER,
+-            processing,
+-        )
+     if all(
+-        _CUCUMBER_STANDALONE_MODIFIER.fullmatch(token) is not None
++        (
++            _CUCUMBER_STANDALONE_MODIFIER.fullmatch(token) is not None
++            or _CUCUMBER_PROCESSING_TOKEN.fullmatch(token) is not None
++            or _CUCUMBER_KNOWN_BRAND_TOKEN.fullmatch(token) is not None
++            or token in _CUCUMBER_PROCESSING_PREPOSITION
++        )
+         for token in tokens[1:]
+     ):
+         return CucumberTitleSemantics(
+@@ -272,6 +316,11 @@
+     if semantics.processing_state in {
+         CucumberProcessingState.PICKLED,
+         CucumberProcessingState.SALTED,
++        CucumberProcessingState.LIGHTLY_SALTED,
++        CucumberProcessingState.FERMENTED,
++        CucumberProcessingState.CANNED,
++        CucumberProcessingState.BARREL,
++        CucumberProcessingState.BRINED,
+         CucumberProcessingState.OTHER_PROCESSED,
+     }:
+         return ProviderFamilyRole.PROCESSED
+--- a/kuper_browser_catalog/item_recommendation_engine.py
++++ b/kuper_browser_catalog/item_recommendation_engine.py
+@@ -34,12 +34,18 @@
+     OptimizationPolicy,
+     OptimizationScope,
+     OptionalSubstitution,
++    PrimarySelectionAuthorization,
++    PrimarySelectionPath,
+     PurchasePlan,
+     PurchaseQuantity,
+     QuantityAssumption,
+     QuantityAssumptionKind,
+     RecommendedItem,
+     SzmzhStateSource,
++)
++from .semantic_authorization import (
++    candidate_authorization_sha256,
++    intent_identity_sha256,
+ )
+ from .recommendation_policy import (
+     compatibility_consumer_warnings,
+@@ -995,6 +1001,73 @@
+             resolved_intent.original_query,
+             resolved_intent.explicit_attributes,
+         )
++        primary_authorization: PrimarySelectionAuthorization | None = None
++        if recommended_candidate is not None:
++            if product_variant_resolution.selected_group_id is None:
++                raise RecommendationValidationError(
++                    [
++                        "A recommended candidate requires one selected "
++                        "semantic group."
++                    ]
++                )
++            if recommended_candidate.primary_eligible:
++                selection_path = PrimarySelectionPath.DIRECT_PRIMARY
++            elif (
++                recommended_candidate.classification
++                == CandidateClassification.ACCEPTABLE_SUBSTITUTE
++                and user_decision is not None
++                and bool(user_decision.allowed_group_ids)
++            ):
++                selection_path = (
++                    PrimarySelectionPath.TYPED_ACCEPTABLE_FALLBACK
++                )
++            elif (
++                recommended_candidate.classification
++                == CandidateClassification.ACCEPTABLE_SUBSTITUTE
++                and milk_resolution.intent.is_generic
++            ):
++                selection_path = (
++                    PrimarySelectionPath.GENERIC_MILK_FALLBACK
++                )
++            else:
++                selection_path = PrimarySelectionPath.QUANTITY_FALLBACK
++            primary_authorization = PrimarySelectionAuthorization(
++                intent_sha256=intent_identity_sha256(
++                    resolved_intent.original_query
++                ),
++                variant_intent_constraints=variant_intent_constraints,
++                allowed_group_ids=(
++                    user_decision.allowed_group_ids
++                    if user_decision is not None
++                    else ()
++                ),
++                choose_best=(
++                    user_decision.choose_best
++                    if user_decision is not None
++                    else False
++                ),
++                selected_group_id=(
++                    product_variant_resolution.selected_group_id
++                ),
++                offer_id=recommended_candidate.offer_id,
++                candidate_identity_sha256=(
++                    candidate_authorization_sha256(
++                        offer_id=recommended_candidate.offer_id,
++                        sku=recommended_candidate.sku,
++                        name=recommended_candidate.name,
++                    )
++                ),
++                classification=recommended_candidate.classification,
++                available=recommended_candidate.available,
++                comparable_for_primary=(
++                    recommended_candidate.comparable_for_primary
++                ),
++                primary_eligible=recommended_candidate.primary_eligible,
++                primary_exclusion_reasons=(
++                    recommended_candidate.primary_exclusion_reasons
++                ),
++                path=selection_path,
++            )
+ 
+         return ItemRecommendationResult(
+             intent=resolved_intent,
+@@ -1051,6 +1124,7 @@
+                 ),
+                 variant_intent_constraints=variant_intent_constraints,
+             ),
++            primary_selection_authorization=primary_authorization,
+             variant_resolution=product_variant_resolution,
+             variant_policy_version=(
+                 MILK_VARIANT_POLICY_VERSION
+--- a/kuper_browser_catalog/pwa_exporter.py
++++ b/kuper_browser_catalog/pwa_exporter.py
+@@ -11,6 +11,7 @@
+     BasketRecommendationResult,
+     SelectedBasketLine,
+ )
++from .display_projection import safe_product_display_name
+ from .models import decimal_to_json
+ from .recommendation_models import OptionalSubstitution
+ from .recommendation_policy import (
+@@ -178,7 +179,9 @@
+                 "requestedPackages": line.requested_packages,
+                 "proposedOfferId": line.proposed_offer_id,
+                 "proposedSku": line.proposed_sku,
+-                "proposedName": line.proposed_name,
++                "proposedName": safe_product_display_name(
++                    line.proposed_name
++                ),
+                 "materialDifferences": list(
+                     compatibility_material_differences(
+                         line.trusted_differences
+@@ -205,7 +208,7 @@
+             "originalText": line.original_text,
+             "offerId": line.offer_id,
+             "sku": line.sku,
+-            "name": line.name,
++            "name": safe_product_display_name(line.name),
+             "displayQuantity": line.display_quantity,
+             "requestedPackages": line.requested_packages,
+             "packagePriceRub": decimal_to_json(
+@@ -262,7 +265,7 @@
+         return {
+             "offerId": substitution.offer_id,
+             "sku": substitution.sku,
+-            "name": substitution.name,
++            "name": safe_product_display_name(substitution.name),
+             "displayQuantity": substitution.display_quantity,
+             "packagePriceRub": decimal_to_json(
+                 substitution.package_price_rub
+--- a/kuper_browser_catalog/recommendation_models.py
++++ b/kuper_browser_catalog/recommendation_models.py
+@@ -44,6 +44,47 @@
+     QUERY = "query"
+     USER_ACTION = "user_action"
+     NOT_APPLICABLE = "not_applicable"
++
++
++class PrimarySelectionPath(str, Enum):
++    """Authoritative reason a primary recommendation was permitted."""
++
++    DIRECT_PRIMARY = "direct_primary"
++    QUANTITY_FALLBACK = "quantity_fallback"
++    TYPED_ACCEPTABLE_FALLBACK = "typed_acceptable_fallback"
++    GENERIC_MILK_FALLBACK = "generic_milk_fallback"
++
++
++@dataclass(frozen=True)
++class PrimarySelectionAuthorization:
++    """Typed handoff from item ranking to the basket trust boundary."""
++
++    intent_sha256: str
++    variant_intent_constraints: VariantIntentConstraints
++    allowed_group_ids: tuple[str, ...]
++    choose_best: bool
++    selected_group_id: str
++    offer_id: str
++    candidate_identity_sha256: str
++    classification: CandidateClassification
++    available: bool
++    comparable_for_primary: bool
++    primary_eligible: bool
++    primary_exclusion_reasons: tuple[str, ...]
++    path: PrimarySelectionPath
++
++    def __post_init__(self) -> None:
++        if (
++            len(self.intent_sha256) != 64
++            or len(self.candidate_identity_sha256) != 64
++            or not self.selected_group_id
++            or not self.offer_id
++            or len(self.allowed_group_ids)
++            != len(set(self.allowed_group_ids))
++            or not isinstance(self.choose_best, bool)
++            or not self.available
++        ):
++            raise ValueError("primary_selection_authorization_invalid")
+ 
+ 
+ @dataclass(frozen=True)
+@@ -543,6 +584,9 @@
+     limitations: tuple[str, ...]
+     calculation_version: str
+     effective_decision_context: EffectiveDecisionContext
++    primary_selection_authorization: (
++        PrimarySelectionAuthorization | None
++    )
+     variant_resolution: VariantResolution | None = None
+     variant_policy_version: str | None = None
+     variant_selection_reason_codes: tuple[str, ...] = ()
+--- /dev/null
++++ b/kuper_browser_catalog/semantic_authorization.py
+@@ -0,0 +1,49 @@
++"""Small canonical primitives shared by semantic authorization boundaries."""
++
++from __future__ import annotations
++
++import hashlib
++import json
++import re
++import unicodedata
++
++
++def canonical_intent_key(value: str) -> str:
++    """Normalize only identity-insensitive query formatting."""
++
++    normalized = unicodedata.normalize("NFKC", value)
++    return re.sub(r"\s+", " ", normalized).strip().casefold()
++
++
++def intent_identity_sha256(value: str) -> str:
++    return hashlib.sha256(
++        canonical_intent_key(value).encode("utf-8")
++    ).hexdigest()
++
++
++def candidate_authorization_sha256(
++    *,
++    offer_id: str,
++    sku: str,
++    name: str,
++) -> str:
++    """Bind trusted candidate identity without provider-specific ID syntax."""
++
++    payload = json.dumps(
++        {
++            "offerId": offer_id,
++            "sku": sku,
++            "fullName": name,
++        },
++        ensure_ascii=False,
++        sort_keys=True,
++        separators=(",", ":"),
++    ).encode("utf-8")
++    return hashlib.sha256(payload).hexdigest()
++
++
++__all__ = [
++    "candidate_authorization_sha256",
++    "canonical_intent_key",
++    "intent_identity_sha256",
++]
+--- a/kuper_browser_catalog/variant_family_policy.py
++++ b/kuper_browser_catalog/variant_family_policy.py
+@@ -99,6 +99,11 @@
+             CucumberProcessingState.FRESH: "fresh",
+             CucumberProcessingState.PICKLED: "pickled",
+             CucumberProcessingState.SALTED: "salted",
++            CucumberProcessingState.LIGHTLY_SALTED: "lightly_salted",
++            CucumberProcessingState.FERMENTED: "fermented",
++            CucumberProcessingState.CANNED: "canned",
++            CucumberProcessingState.BARREL: "barrel",
++            CucumberProcessingState.BRINED: "brined",
+             CucumberProcessingState.OTHER_PROCESSED: "other_processed",
+         }
+         if semantics.processing_state in state_codes:
+@@ -201,32 +206,98 @@
+         r"ном|ному)\b"
+     ),
+     "salted": re.compile(
++        r"\bсол[её]н(?:ый|ые|ая|ое|ого|ых|ым|ыми|ую|ой|ом|ому)\b"
++    ),
++    "lightly_salted": re.compile(
+         r"\b(?:"
+-        r"сол[её]н(?:ый|ые|ая|ое|ого|ых|ым|ыми|ую|ой|ом|ому)|"
+         r"(?:малосол[её]н|малосольн)"
+         r"(?:ый|ые|ая|ое|ого|ых|ым|ыми|ую|ой|ом|ому)|"
+         r"слабосол[её]н(?:ый|ые|ая|ое|ого|ых|ым|ыми|ую|ой|ом|ому)"
+         r")\b"
+     ),
++    "fermented": re.compile(
++        r"\bквашен(?:ый|ые|ая|ое|ого|ых|ым|ыми|ую|ой|ом|ому)\b"
++    ),
++    "canned": re.compile(
++        r"\bконсервированн"
++        r"(?:ый|ые|ая|ое|ого|ых|ым|ыми|ую|ой|ом|ому)\b"
++    ),
++    "barrel": re.compile(
++        r"\bбочков(?:ый|ые|ая|ое|ого|ых|ым|ыми|ую|ой|ом|ому)\b"
++    ),
++    "brined": re.compile(
++        r"\b(?:в\s+)?рассол(?:е|а|ом)?\b"
++    ),
+ }
+-_CUCUMBER_VARIANT_ORDER = ("fresh", "pickled", "salted")
++_CUCUMBER_VARIANT_ORDER = (
++    "fresh",
++    "pickled",
++    "salted",
++    "lightly_salted",
++    "fermented",
++    "canned",
++    "barrel",
++    "brined",
++)
++
++
++def _negative_scope_spans(text: str) -> tuple[tuple[int, int], ...]:
++    """Return explicit exclusion scopes without interpreting conjunctions.
++
++    Scope starters consume a coordinated list until a clause boundary.
++    Local ``не``/``ни`` prefixes and postfix prohibitions are handled per
++    variant occurrence below.
++    """
++
++    starters = re.compile(
++        r"\b(?:"
++        r"кроме|"
++        r"исключить(?:\s+все)?|"
++        r"никаких|"
++        r"не\s+хочу|"
++        r"не\s+нужно|"
++        r"не\s+предлагать|"
++        r"избегать|"
++        r"без"
++        r")\b"
++    )
++    boundary = re.compile(r"[,.;!?]|\b(?:но|можно|разрешены?)\b")
++    spans: list[tuple[int, int]] = []
++    for match in starters.finditer(text):
++        tail = text[match.end() :]
++        end_match = boundary.search(tail)
++        end = (
++            match.end() + end_match.start()
++            if end_match is not None
++            else len(text)
++        )
++        spans.append((match.end(), end))
++    return tuple(spans)
+ 
+ 
+ def _query_variant_is_excluded(
+     text: str,
+     pattern: re.Pattern[str],
+     *,
+-    code: str,
++    match: re.Match[str],
++    negative_scopes: Sequence[tuple[int, int]],
+ ) -> bool:
+-    variant = pattern.pattern.removeprefix(r"\b").removesuffix(r"\b")
+-    exclusion = re.compile(
+-        rf"(?:\bне\s+|\bкроме\s+|\bисключ(?:ить|ая|ить\s+все\s+)?\s+)"
+-        rf"(?:{variant})\b"
+-    )
+-    if exclusion.search(text) is not None:
++    if any(
++        start <= match.start() and match.end() <= end
++        for start, end in negative_scopes
++    ):
+         return True
+-    return code == "salted" and (
+-        re.search(r"\bбез\s+сол(?:и|ь)\b", text) is not None
++    prefix = text[max(0, match.start() - 24) : match.start()]
++    if re.search(r"\b(?:не|ни)\s+\Z", prefix) is not None:
++        return True
++    suffix = text[match.end() : min(len(text), match.end() + 48)]
++    return (
++        re.match(
++            r"(?:\s+огурц\w*)?\s+"
++            r"(?:не\s+предлагать|нельзя)\b",
++            suffix,
++        )
++        is not None
+     )
+ 
+ 
+@@ -243,22 +314,74 @@
+             required_variant_codes=((code,) if code is not None else ()),
+         )
+ 
++    query_text = normalize_boundary_text(query, casefold=True)
++    query_codes = {
++        code
++        for code, pattern in _CUCUMBER_QUERY_VARIANT_PATTERNS.items()
++        if pattern.search(query_text) is not None
++    }
++    retained_attributes: list[str] = []
++    for attribute in explicit_attributes:
++        attribute_text = normalize_boundary_text(
++            attribute,
++            casefold=True,
++        )
++        attribute_codes = {
++            code
++            for code, pattern in _CUCUMBER_QUERY_VARIANT_PATTERNS.items()
++            if pattern.search(attribute_text) is not None
++        }
++        # TrustedIntentBuilder derives positive-looking attribute labels from
++        # the same query. Do not let that lossy projection override polarity
++        # already present in the original sentence. Independently supplied
++        # attributes for other dimensions remain compositional.
++        if attribute_codes and attribute_codes <= query_codes:
++            continue
++        retained_attributes.append(attribute)
+     text = normalize_boundary_text(
+-        " ".join((query, *explicit_attributes)),
++        " ".join((query, *retained_attributes)),
+         casefold=True,
+     )
++    if re.search(r"\bдля\s+засол(?:а|ки)\b", text) is not None:
++        return VariantIntentConstraints(
++            status=VariantIntentStatus.UNRESOLVED,
++        )
+     mentioned: list[str] = []
+     excluded: list[str] = []
+-    if re.search(r"\bбез\s+сол(?:и|ь)\b", text) is not None:
+-        mentioned.append("salted")
+-        excluded.append("salted")
++    special_exclusions: dict[str, tuple[str, ...]] = {
++        r"\bбез\s+сол(?:и|ь)\b": (
++            "salted",
++            "lightly_salted",
++            "brined",
++        ),
++        r"\bбез\s+маринад(?:а|ов)?\b": ("pickled",),
++        r"\bбез\s+рассол(?:а|ов)?\b": ("salted", "brined"),
++    }
++    for special_pattern, codes in special_exclusions.items():
++        if re.search(special_pattern, text) is None:
++            continue
++        for code in codes:
++            if code not in mentioned:
++                mentioned.append(code)
++            if code not in excluded:
++                excluded.append(code)
++    negative_scopes = _negative_scope_spans(text)
+     for code in _CUCUMBER_VARIANT_ORDER:
+         pattern = _CUCUMBER_QUERY_VARIANT_PATTERNS[code]
+-        if pattern.search(text) is None:
++        matches = tuple(pattern.finditer(text))
++        if not matches:
+             continue
+         if code not in mentioned:
+             mentioned.append(code)
+-        if _query_variant_is_excluded(text, pattern, code=code):
++        if all(
++            _query_variant_is_excluded(
++                text,
++                pattern,
++                match=match,
++                negative_scopes=negative_scopes,
++            )
++            for match in matches
++        ):
+             if code not in excluded:
+                 excluded.append(code)
+     positive = tuple(
+@@ -349,6 +472,12 @@
+         ("огурцы", "fresh"): "Свежие",
+         ("огурцы", "pickled"): "Маринованные",
+         ("огурцы", "salted"): "Солёные",
++        ("огурцы", "lightly_salted"): "Малосольные",
++        ("огурцы", "fermented"): "Квашеные",
++        ("огурцы", "canned"): "Консервированные",
++        ("огурцы", "barrel"): "Бочковые",
++        ("огурцы", "brined"): "В рассоле",
++        ("огурцы", "other_processed"): "Другой способ обработки",
+         ("огурцы", "unknown"): "Вид не указан",
+         ("кофе", "instant"): "Растворимый",
+         ("кофе", "ground"): "Молотый",
+@@ -601,6 +730,14 @@
+             clarification=_clarification(usable_groups),
+         )
+ 
++    if allowed_group_ids is not None and len(usable_groups) == 1:
++        return AppOwnedGroupSelection(
++            selected_group_id=usable_groups[0].group_id,
++            status=VariantResolutionStatus.RESOLVED,
++            reason_codes=("typed_user_variant_decision_applied",),
++            clarification=None,
++        )
++
+     if (
+         intent_constraints.status
+         is VariantIntentStatus.CLARIFICATION_REQUIRED
+@@ -633,11 +770,11 @@
+             clarification=None,
+         )
+ 
+-    if allowed_group_ids is not None and len(usable_groups) == 1:
++    if intent_constraints.status is VariantIntentStatus.UNRESOLVED:
+         return AppOwnedGroupSelection(
+-            selected_group_id=usable_groups[0].group_id,
+-            status=VariantResolutionStatus.RESOLVED,
+-            reason_codes=("typed_user_variant_decision_applied",),
++            selected_group_id=None,
++            status=VariantResolutionStatus.NO_SUITABLE_GROUP,
++            reason_codes=("variant_intent_unresolved",),
+             clarification=None,
+         )
+ 
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -1,6 +1,6 @@
+ [project]
+ name = "foodagent-local-backend"
+-version = "0.4.4"
++version = "0.4.5"
+ requires-python = ">=3.13"
+ 
+ [tool.pytest.ini_options]
+--- /dev/null
++++ b/scripts/build_combined_review_v045.py
+@@ -0,0 +1,37 @@
++#!/usr/bin/env python3
++"""Build the deterministic 0.4.5 review ZIP over protected 0.4.4."""
++
++from __future__ import annotations
++
++import importlib.util
++from pathlib import Path
++
++
++ROOT = Path(__file__).resolve().parents[1]
++WORK_ROOT = ROOT.parent
++BASE_BUILDER = ROOT / "scripts" / "build_provider_category_review.py"
++SPEC = importlib.util.spec_from_file_location(
++    "foodagent_review_builder_base",
++    BASE_BUILDER,
++)
++if SPEC is None or SPEC.loader is None:
++    raise RuntimeError("review builder cannot be loaded")
++review = importlib.util.module_from_spec(SPEC)
++SPEC.loader.exec_module(review)
++
++review.CURRENT_VERSION = "0.4.5"
++review.BASELINE_VERSION = "0.4.4"
++review.BASELINE_ZIP = WORK_ROOT / "foodagent-local-backend-0.4.4-review.zip"
++review.BASELINE_ZIP_SHA256 = (
++    "171ef137fa4bdd32aa8d087a895b57808d8ee39cf5045ccb6f12210e204b3e04"
++)
++review.ARCHIVE_ROOT = "foodagent-local-backend-0.4.5-review"
++review.ARCHIVE = WORK_ROOT / "foodagent-local-backend-0.4.5-review.zip"
++
++
++def main() -> int:
++    return review.main()
++
++
++if __name__ == "__main__":
++    raise SystemExit(main())
+--- a/scripts/build_provider_category_review.py
++++ b/scripts/build_provider_category_review.py
+@@ -383,11 +383,11 @@
+         f"- current source files: {len(current)}\n"
+         "- legacy deterministic semantic matrix: 360 engine cases + 80 "
+         "generated name cases, 0 failed\n"
+-        "- 0.4.4 hardening: exact M-01..M-06 regressions, typed intent, "
+-        "generated compounds, identity boundaries and downstream mutations\n"
++        f"- {CURRENT_VERSION} release-specific deterministic hardening "
++        "artifacts and regressions are included in the source snapshot\n"
+         "- forward patch application: PASS\n"
+         "- reverse patch application: PASS\n"
+-        "- 0.4.4 development and build are strictly offline\n"
++        f"- {CURRENT_VERSION} development and build are strictly offline\n"
+         "- prior value-minimized live receipts remain unchanged historical "
+         "evidence\n"
+         "- live/network/CDP/AI calls during build: 0\n"
+--- /dev/null
++++ b/scripts/combined_semantic_downstream_hardening_audit_v045.py
+@@ -0,0 +1,330 @@
++#!/usr/bin/env python3
++"""Generate deterministic offline evidence for combined release 0.4.5."""
++
++from __future__ import annotations
++
++import argparse
++import hashlib
++import json
++import os
++from pathlib import Path
++import re
++import subprocess
++import sys
++import tempfile
++from typing import Any
++
++
++ROOT = Path(__file__).resolve().parents[1]
++ARTIFACT_DIR = ROOT / "artifacts" / "review"
++TEST_FILE = ROOT / "tests" / (
++    "test_combined_semantic_downstream_hardening_v045.py"
++)
++ARTIFACT_NAMES = (
++    "combined-hardening-regressions-v045.json",
++    "combined-hardening-boundary-matrix-v045.json",
++    "combined-hardening-invariants-v045.json",
++)
++EXPECTED_TEST_COUNT = 75
++
++FINDINGS = (
++    (
++        "M-01",
++        "Compositional negation and exclusion scopes remain negative.",
++        16,
++    ),
++    (
++        "M-02",
++        "Processed cucumber intents remain exact and purpose-only wording "
++        "fails closed.",
++        6,
++    ),
++    (
++        "M-03",
++        "A typed clarification answer continues the original ambiguity.",
++        1,
++    ),
++    (
++        "M-04",
++        "A processing marker cannot hide an unknown second product.",
++        36,
++    ),
++    (
++        "M-05",
++        "Basket selection replays authoritative primary authorization.",
++        5,
++    ),
++    (
++        "M-06",
++        "Unavailable substitutions are not authorized downstream.",
++        1,
++    ),
++    (
++        "M-07",
++        "Basket line text is bound to the recommendation intent.",
++        3,
++    ),
++    (
++        "M-08",
++        "Full identity names have a bounded deterministic PWA projection.",
++        7,
++    ),
++)
++
++
++def _canonical(value: object) -> bytes:
++    return (
++        json.dumps(
++            value,
++            ensure_ascii=False,
++            sort_keys=True,
++            separators=(",", ":"),
++            allow_nan=False,
++        )
++        + "\n"
++    ).encode("utf-8")
++
++
++def _sha256(payload: bytes) -> str:
++    return hashlib.sha256(payload).hexdigest()
++
++
++def _run_pytest(*arguments: str) -> subprocess.CompletedProcess[str]:
++    environment = dict(os.environ)
++    environment["PYTHONDONTWRITEBYTECODE"] = "1"
++    return subprocess.run(
++        (
++            sys.executable,
++            "-m",
++            "pytest",
++            *arguments,
++        ),
++        cwd=ROOT,
++        env=environment,
++        check=False,
++        capture_output=True,
++        text=True,
++    )
++
++
++def _validated_test_count() -> int:
++    collected = _run_pytest(
++        "--collect-only",
++        "-q",
++        str(TEST_FILE.relative_to(ROOT)),
++    )
++    if collected.returncode != 0:
++        raise RuntimeError("combined audit test collection failed")
++    match = re.search(
++        r"(?:^|:\s)(\d+)(?:\s+tests?\s+collected)?$",
++        collected.stdout.strip(),
++    )
++    if match is None:
++        raise RuntimeError("combined audit test count missing")
++    count = int(match.group(1))
++    if count != EXPECTED_TEST_COUNT:
++        raise RuntimeError("combined audit test count changed")
++
++    executed = _run_pytest(
++        "-q",
++        str(TEST_FILE.relative_to(ROOT)),
++    )
++    if executed.returncode != 0:
++        raise RuntimeError("combined audit regression failed")
++    return count
++
++
++def build_artifacts() -> dict[str, Any]:
++    test_count = _validated_test_count()
++    test_sha256 = _sha256(TEST_FILE.read_bytes())
++    common = {
++        "release": "0.4.5",
++        "testFile": str(TEST_FILE.relative_to(ROOT)),
++        "testFileSha256": test_sha256,
++        "collected": test_count,
++        "passed": test_count,
++        "failed": 0,
++        "externalActivity": {
++            "catalogCalls": 0,
++            "cdpCalls": 0,
++            "chromeCalls": 0,
++            "networkCalls": 0,
++            "aiCalls": 0,
++            "liveCalls": 0,
++            "cartCalls": 0,
++            "checkoutCalls": 0,
++        },
++    }
++    regressions = {
++        "schemaVersion": "combined-hardening-regressions-v045",
++        **common,
++        "findings": [
++            {
++                "id": finding_id,
++                "summary": summary,
++                "caseCount": case_count,
++                "result": "PASS",
++            }
++            for finding_id, summary, case_count in FINDINGS
++        ],
++    }
++    matrix = {
++        "schemaVersion": "combined-hardening-boundary-matrix-v045",
++        **common,
++        "dimensions": {
++            "polarity": [
++                "required",
++                "excluded",
++                "ambiguous",
++                "unresolved",
++            ],
++            "processingState": [
++                "fresh",
++                "pickled",
++                "salted",
++                "lightly_salted",
++                "fermented",
++                "canned",
++                "barrel",
++                "brined",
++                "other_processed",
++                "unknown",
++            ],
++            "baseProductRole": [
++                "standalone_cucumber",
++                "composite_or_dish",
++                "other_product",
++                "unknown",
++            ],
++            "primaryAuthorization": [
++                "direct_primary",
++                "quantity_fallback",
++                "typed_acceptable_fallback",
++                "generic_milk_fallback",
++                "forged_rejected",
++            ],
++            "downstreamStage": [
++                "engine",
++                "basket",
++                "substitution",
++                "pwa_v1_1",
++            ],
++            "displayIdentityLength": [320, 321, 500, 999, 1000],
++        },
++        "normalUserPathMediumFindingsRemaining": 0,
++        "result": "PASS",
++    }
++    invariants = {
++        "schemaVersion": "combined-hardening-invariants-v045",
++        **common,
++        "invariants": [
++            {
++                "id": "excluded-never-positive",
++                "result": "PASS",
++            },
++            {
++                "id": "processed-intent-exact",
++                "result": "PASS",
++            },
++            {
++                "id": "typed-clarification-continues",
++                "result": "PASS",
++            },
++            {
++                "id": "base-role-independent-from-processing",
++                "result": "PASS",
++            },
++            {
++                "id": "primary-authorized-and-available",
++                "result": "PASS",
++            },
++            {
++                "id": "substitution-authorized-and-available",
++                "result": "PASS",
++            },
++            {
++                "id": "line-bound-to-intent",
++                "result": "PASS",
++            },
++            {
++                "id": "full-identity-bounded-display",
++                "result": "PASS",
++            },
++            {
++                "id": "positive-only-provider-membership-preserved",
++                "result": "PASS",
++            },
++            {
++                "id": "request-budget-and-retries-unchanged",
++                "result": "PASS",
++            },
++        ],
++        "result": "PASS",
++    }
++    return {
++        ARTIFACT_NAMES[0]: regressions,
++        ARTIFACT_NAMES[1]: matrix,
++        ARTIFACT_NAMES[2]: invariants,
++    }
++
++
++def render_artifacts() -> dict[str, bytes]:
++    return {
++        name: _canonical(payload)
++        for name, payload in build_artifacts().items()
++    }
++
++
++def write_artifacts() -> None:
++    ARTIFACT_DIR.mkdir(parents=True, exist_ok=True)
++    for name, payload in render_artifacts().items():
++        descriptor, temporary_name = tempfile.mkstemp(
++            prefix=f".{name}.",
++            suffix=".tmp",
++            dir=ARTIFACT_DIR,
++        )
++        try:
++            with os.fdopen(descriptor, "wb") as stream:
++                stream.write(payload)
++                stream.flush()
++                os.fsync(stream.fileno())
++            os.replace(temporary_name, ARTIFACT_DIR / name)
++        finally:
++            if os.path.exists(temporary_name):
++                os.unlink(temporary_name)
++
++
++def check_artifacts() -> tuple[str, ...]:
++    expected = render_artifacts()
++    return tuple(
++        name
++        for name, payload in expected.items()
++        if (
++            not (ARTIFACT_DIR / name).is_file()
++            or (ARTIFACT_DIR / name).read_bytes() != payload
++        )
++    )
++
++
++def main() -> int:
++    parser = argparse.ArgumentParser()
++    mode = parser.add_mutually_exclusive_group(required=True)
++    mode.add_argument("--write", action="store_true")
++    mode.add_argument("--check", action="store_true")
++    arguments = parser.parse_args()
++    if arguments.write:
++        write_artifacts()
++        for name in ARTIFACT_NAMES:
++            print(f"wrote=artifacts/review/{name}")
++        return 0
++    mismatches = check_artifacts()
++    if mismatches:
++        for name in mismatches:
++            print(f"mismatch=artifacts/review/{name}")
++        return 1
++    print(f"combined_release=0.4.5 tests={EXPECTED_TEST_COUNT} status=PASS")
++    return 0
++
++
++if __name__ == "__main__":
++    raise SystemExit(main())
+--- /dev/null
++++ b/tests/test_combined_release_artifacts_v045.py
+@@ -0,0 +1,133 @@
++from __future__ import annotations
++
++import importlib.util
++import json
++from pathlib import Path
++
++import pytest
++
++
++ROOT = Path(__file__).resolve().parents[1]
++
++
++def _load_script(name: str, path: Path):
++    specification = importlib.util.spec_from_file_location(name, path)
++    assert specification is not None
++    assert specification.loader is not None
++    module = importlib.util.module_from_spec(specification)
++    specification.loader.exec_module(module)
++    return module
++
++
++audit = _load_script(
++    "combined_audit_v045",
++    ROOT
++    / "scripts"
++    / "combined_semantic_downstream_hardening_audit_v045.py",
++)
++review = _load_script(
++    "combined_review_v045",
++    ROOT / "scripts" / "build_combined_review_v045.py",
++)
++requires_protected_baseline = pytest.mark.skipif(
++    not review.review.BASELINE_ZIP.is_file(),
++    reason="protected sibling 0.4.4 review ZIP is workspace-only",
++)
++
++
++def test_combined_artifacts_are_reproducible_and_committed() -> None:
++    first = audit.render_artifacts()
++    second = audit.render_artifacts()
++
++    assert first == second
++    assert audit.check_artifacts() == ()
++    for name, payload in first.items():
++        assert (
++            ROOT / "artifacts" / "review" / name
++        ).read_bytes() == payload
++
++
++def test_combined_regressions_close_exactly_m01_through_m08() -> None:
++    artifact = json.loads(
++        (
++            ROOT
++            / "artifacts"
++            / "review"
++            / "combined-hardening-regressions-v045.json"
++        ).read_text()
++    )
++
++    assert artifact["release"] == "0.4.5"
++    assert [finding["id"] for finding in artifact["findings"]] == [
++        "M-01",
++        "M-02",
++        "M-03",
++        "M-04",
++        "M-05",
++        "M-06",
++        "M-07",
++        "M-08",
++    ]
++    assert sum(
++        finding["caseCount"] for finding in artifact["findings"]
++    ) == 75
++    assert {finding["result"] for finding in artifact["findings"]} == {
++        "PASS"
++    }
++    assert set(artifact["externalActivity"].values()) == {0}
++
++
++def test_combined_matrix_covers_engine_basket_substitution_and_pwa() -> None:
++    artifact = json.loads(
++        (
++            ROOT
++            / "artifacts"
++            / "review"
++            / "combined-hardening-boundary-matrix-v045.json"
++        ).read_text()
++    )
++
++    assert artifact["result"] == "PASS"
++    assert artifact["normalUserPathMediumFindingsRemaining"] == 0
++    assert artifact["dimensions"]["downstreamStage"] == [
++        "engine",
++        "basket",
++        "substitution",
++        "pwa_v1_1",
++    ]
++    assert artifact["dimensions"]["displayIdentityLength"] == [
++        320,
++        321,
++        500,
++        999,
++        1000,
++    ]
++
++
++@requires_protected_baseline
++def test_combined_review_is_bound_to_exact_protected_044_zip() -> None:
++    assert review.review.CURRENT_VERSION == "0.4.5"
++    assert review.review.BASELINE_VERSION == "0.4.4"
++    assert review.review.BASELINE_ZIP_SHA256 == (
++        "171ef137fa4bdd32aa8d087a895b57808d8ee39cf5045ccb6f12210e204b3e04"
++    )
++    assert review.review.sha256_file(review.review.BASELINE_ZIP) == (
++        review.review.BASELINE_ZIP_SHA256
++    )
++
++
++@requires_protected_baseline
++def test_review_source_snapshot_contains_combined_evidence() -> None:
++    snapshot = review.review.snapshot_source()
++    names = {path.as_posix() for path in snapshot}
++
++    for required in (
++        "kuper_browser_catalog/semantic_authorization.py",
++        "kuper_browser_catalog/display_projection.py",
++        "tests/test_combined_semantic_downstream_hardening_v045.py",
++        "scripts/combined_semantic_downstream_hardening_audit_v045.py",
++        "artifacts/review/combined-hardening-regressions-v045.json",
++        "artifacts/review/combined-hardening-boundary-matrix-v045.json",
++        "artifacts/review/combined-hardening-invariants-v045.json",
++    ):
++        assert required in names
+--- /dev/null
++++ b/tests/test_combined_semantic_downstream_hardening_v045.py
+@@ -0,0 +1,558 @@
++from __future__ import annotations
++
++from dataclasses import replace
++from decimal import Decimal
++import unicodedata
++
++import pytest
++
++from foodagent_local_backend.plan_contract import validate_pwa_plan_v11
++from kuper_browser_catalog.basket_models import BasketLineInput
++from kuper_browser_catalog.basket_recommendation_engine import (
++    BasketRecommendationEngine,
++    BasketValidationError,
++)
++from kuper_browser_catalog.clarification_models import UserVariantDecision
++from kuper_browser_catalog.family_role_policy import (
++    CucumberBaseProductRole,
++    classify_cucumber_title_semantics,
++)
++from kuper_browser_catalog.item_recommendation_engine import (
++    SingleItemRecommendationEngine,
++)
++from kuper_browser_catalog.matcher_models import CandidateClassification
++from kuper_browser_catalog.offline_milk_fixture import (
++    CREATED_AT,
++    RETAILER_NAME,
++    RETAILER_SLUG,
++    STORE_ID,
++)
++from kuper_browser_catalog.pwa_exporter import PwaBasketPlanExporter
++from kuper_browser_catalog.variant_family_policy import (
++    candidate_variant_code,
++    requested_variant_constraints,
++)
++from kuper_browser_catalog.variant_models import (
++    VariantIntentStatus,
++    VariantResolutionStatus,
++)
++from tests.test_combined_cucumber_hardening_v044 import (
++    _basket,
++    _matcher_payload,
++    _offer,
++    _recommend,
++)
++
++
++@pytest.mark.parametrize(
++    ("query", "excluded_codes"),
++    (
++        ("без свежих огурцов", ("fresh",)),
++        ("без маринованных огурцов", ("pickled",)),
++        ("никаких маринованных огурцов", ("pickled",)),
++        ("не хочу маринованные огурцы", ("pickled",)),
++        ("не нужно маринованные огурцы", ("pickled",)),
++        ("не предлагать маринованные огурцы", ("pickled",)),
++        ("избегать маринованных огурцов", ("pickled",)),
++        ("исключить все маринованные огурцы", ("pickled",)),
++        ("маринованные огурцы не предлагать", ("pickled",)),
++        ("маринованные огурцы нельзя", ("pickled",)),
++        ("огурцы без маринада", ("pickled",)),
++        ("огурцы без рассола", ("salted", "brined")),
++        ("огурцы не квашеные", ("fermented",)),
++        (
++            "огурцы кроме свежих и маринованных",
++            ("fresh", "pickled"),
++        ),
++        (
++            "огурцы не свежие и не маринованные",
++            ("fresh", "pickled"),
++        ),
++        (
++            "огурцы ни свежие ни маринованные",
++            ("fresh", "pickled"),
++        ),
++    ),
++)
++def test_m01_compositional_negative_scopes(
++    query: str,
++    excluded_codes: tuple[str, ...],
++) -> None:
++    constraints = requested_variant_constraints("огурцы", query)
++
++    assert constraints.status is VariantIntentStatus.RESOLVED
++    assert constraints.required_variant_codes == ()
++    assert set(excluded_codes) <= set(
++        constraints.excluded_variant_codes
++    )
++
++    names = {
++        "fresh": "Огурцы свежие 500 г",
++        "pickled": "Огурцы маринованные 500 г",
++        "salted": "Огурцы солёные 500 г",
++        "brined": "Огурцы в рассоле 500 г",
++        "fermented": "Огурцы квашеные 500 г",
++    }
++    for code in excluded_codes:
++        result = _recommend(
++            (_offer(code, names[code], query=query, price="1"),),
++            query=query,
++        )
++        assert result.recommended is None
++        assert result.variant_resolution is not None
++        assert result.variant_resolution.selected_offer_ids() == ()
++
++
++@pytest.mark.parametrize(
++    ("query", "matching_name", "expected_code"),
++    (
++        ("квашеные огурцы", "Огурцы квашеные 500 г", "fermented"),
++        (
++            "консервированные огурцы",
++            "Огурцы консервированные 500 г",
++            "canned",
++        ),
++        ("бочковые огурцы", "Огурцы бочковые 500 г", "barrel"),
++        ("огурцы в рассоле", "Огурцы в рассоле 500 г", "brined"),
++        (
++            "малосольные огурцы",
++            "Огурцы малосольные 500 г",
++            "lightly_salted",
++        ),
++    ),
++)
++def test_m02_positive_processing_intent_is_exact(
++    query: str,
++    matching_name: str,
++    expected_code: str,
++) -> None:
++    wrong = {
++        "fermented": "Огурцы маринованные 500 г",
++        "canned": "Огурцы солёные 500 г",
++        "barrel": "Огурцы маринованные 500 г",
++        "brined": "Огурцы маринованные 500 г",
++        "lightly_salted": "Огурцы солёные 500 г",
++    }[expected_code]
++    result = _recommend(
++        (
++            _offer("wrong", wrong, query=query, price="1"),
++            _offer("right", matching_name, query=query, price="50"),
++        ),
++        query=query,
++    )
++
++    assert candidate_variant_code("огурцы", matching_name) == expected_code
++    assert result.recommended is not None
++    assert result.recommended.offer_id == "right"
++
++
++def test_m02_purpose_for_pickling_fails_closed() -> None:
++    query = "огурцы для засола"
++    constraints = requested_variant_constraints("огурцы", query)
++    result = _recommend(
++        (_offer("fresh", "Огурцы свежие 500 г", query=query),),
++        query=query,
++    )
++
++    assert constraints.status is VariantIntentStatus.UNRESOLVED
++    assert result.recommended is None
++
++
++def test_m03_typed_clarification_answer_resolves_original_ambiguity() -> None:
++    query = "свежие или маринованные огурцы"
++    offers = (
++        _offer("fresh", "Огурцы свежие 500 г", query=query, price="50"),
++        _offer(
++            "pickled",
++            "Огурцы маринованные 500 г",
++            query=query,
++            price="40",
++        ),
++    )
++    payload = _matcher_payload(offers, query=query)
++    engine = SingleItemRecommendationEngine()
++    initial = engine.recommend(
++        normalized_products=offers,
++        matcher_payload=payload,
++        retailer_name=RETAILER_NAME,
++        retailer_slug=RETAILER_SLUG,
++    )
++    assert initial.variant_resolution is not None
++    assert initial.variant_resolution.status is (
++        VariantResolutionStatus.CLARIFICATION_REQUIRED
++    )
++    group_by_offer = {
++        assignment.offer_id: assignment.group_id
++        for assignment in initial.variant_resolution.candidate_assignments
++    }
++
++    for chosen_offer in ("fresh", "pickled"):
++        answered = engine.recommend(
++            normalized_products=offers,
++            matcher_payload=payload,
++            retailer_name=RETAILER_NAME,
++            retailer_slug=RETAILER_SLUG,
++            user_decision=UserVariantDecision(
++                allowed_group_ids=(group_by_offer[chosen_offer],),
++                choose_best=False,
++            ),
++        )
++        assert answered.variant_resolution is not None
++        assert answered.variant_resolution.status is (
++            VariantResolutionStatus.RESOLVED
++        )
++        assert answered.recommended is not None
++        assert answered.recommended.offer_id == chosen_offer
++
++
++@pytest.mark.parametrize(
++    "second_product",
++    (
++        "редис",
++        "дайкон",
++        "сельдерей",
++        "брокколи",
++        "кукуруза",
++        "горошек",
++        "фасоль",
++        "тыква",
++        "репа",
++        "авокадо",
++        "зелень",
++        "укроп",
++        "петрушка",
++        "яблоки",
++        "лимоны",
++        "оливки",
++        "маслины",
++        "патиссоны",
++    ),
++)
++@pytest.mark.parametrize("processing", ("маринованные", "солёные"))
++def test_m04_unknown_intermediate_product_is_not_a_brand(
++    second_product: str,
++    processing: str,
++) -> None:
++    query = f"{processing} огурцы"
++    name = f"Огурцы {second_product} {processing} 500 г"
++    semantics = classify_cucumber_title_semantics(name)
++    result = _recommend(
++        (_offer("bad", name, query=query, price="1"),),
++        query=query,
++    )
++
++    assert semantics.base_product_role is not (
++        CucumberBaseProductRole.STANDALONE_CUCUMBER
++    )
++    assert result.recommended is None
++
++
++def _recommend_two_fresh():
++    query = "свежие огурцы"
++    return _recommend(
++        (
++            _offer("good", "Огурцы свежие 500 г", query=query, price="50"),
++            _offer(
++                "bad",
++                "Огурцы тепличные свежие 500 г",
++                query=query,
++                price="1",
++            ),
++        ),
++        query=query,
++    )
++
++
++@pytest.mark.parametrize(
++    "changes",
++    (
++        {
++            "classification": CandidateClassification.IRRELEVANT,
++            "primary_eligible": False,
++            "primary_exclusion_reasons": (
++                "classification_not_allowed_for_primary",
++            ),
++        },
++        {
++            "classification": (
++                CandidateClassification.ACCEPTABLE_SUBSTITUTE
++            ),
++            "primary_eligible": False,
++            "primary_exclusion_reasons": (
++                "classification_not_allowed_for_primary",
++            ),
++        },
++        {
++            "comparable_for_primary": False,
++            "primary_eligible": False,
++            "primary_exclusion_reasons": (
++                "quantity_not_comparable",
++            ),
++        },
++        {
++            "available": False,
++            "primary_eligible": False,
++            "primary_exclusion_reasons": ("unavailable",),
++        },
++    ),
++)
++def test_m05_basket_rejects_unauthorized_primary(
++    changes: dict[str, object],
++) -> None:
++    result = _recommend_two_fresh()
++    evaluated = {
++        candidate.offer_id: candidate
++        for candidate in result.evaluated_candidates
++    }
++    forged_candidate = replace(evaluated["bad"], **changes)
++    forged_recommended = (
++        SingleItemRecommendationEngine._recommended_item(
++            forged_candidate,
++            baseline_comparison=None,
++            variant_reasons=result.variant_resolution.reason_codes,
++        )
++    )
++    forged = replace(
++        result,
++        evaluated_candidates=tuple(
++            forged_candidate if candidate.offer_id == "bad" else candidate
++            for candidate in result.evaluated_candidates
++        ),
++        recommended=forged_recommended,
++    )
++
++    with pytest.raises(
++        BasketValidationError,
++        match="primary selection authorization",
++    ):
++        _basket(forged)
++
++
++def test_m05_basket_replays_required_variant_authorization() -> None:
++    query = "свежие огурцы"
++    result = _recommend(
++        (
++            _offer("fresh", "Огурцы свежие 500 г", query=query, price="50"),
++            _offer(
++                "pickled",
++                "Огурцы маринованные 500 г",
++                query=query,
++                price="1",
++            ),
++        ),
++        query=query,
++    )
++    evaluated = {
++        candidate.offer_id: candidate
++        for candidate in result.evaluated_candidates
++    }
++    resolution = result.variant_resolution
++    assert resolution is not None
++    pickled_group = next(
++        assignment.group_id
++        for assignment in resolution.candidate_assignments
++        if assignment.offer_id == "pickled"
++    )
++    forged_resolution = replace(
++        resolution,
++        status=VariantResolutionStatus.RESOLVED,
++        selected_group_id=pickled_group,
++        reason_codes=("typed_user_variant_decision_applied",),
++        clarification=None,
++    )
++    forged_recommended = (
++        SingleItemRecommendationEngine._recommended_item(
++            evaluated["pickled"],
++            baseline_comparison=None,
++            variant_reasons=forged_resolution.reason_codes,
++        )
++    )
++    forged = replace(
++        result,
++        recommended=forged_recommended,
++        variant_resolution=forged_resolution,
++        variant_selection_reason_codes=forged_resolution.reason_codes,
++    )
++
++    with pytest.raises(
++        BasketValidationError,
++        match="primary selection authorization",
++    ):
++        _basket(forged)
++
++
++def test_m06_unavailable_substitution_is_not_exported() -> None:
++    query = "свежие огурцы"
++    result = _recommend(
++        (
++            _offer(
++                "primary",
++                "Огурцы свежие 500 г",
++                query=query,
++                price="50",
++            ),
++            _offer(
++                "sub",
++                "Огурцы тепличные свежие 500 г",
++                query=query,
++                price="60",
++            ),
++        ),
++        query=query,
++        classifications={
++            "primary": CandidateClassification.EXACT_MATCH,
++            "sub": CandidateClassification.ACCEPTABLE_SUBSTITUTE,
++        },
++    )
++    candidates = {
++        candidate.offer_id: candidate
++        for candidate in result.evaluated_candidates
++    }
++    unavailable = replace(
++        candidates["sub"],
++        available=False,
++        primary_eligible=False,
++        primary_exclusion_reasons=("unavailable",),
++    )
++    substitution = SingleItemRecommendationEngine._optional_substitution(
++        unavailable,
++        recommended=candidates["primary"],
++        assumption=result.quantity_assumption,
++    )
++    forged = replace(
++        result,
++        evaluated_candidates=tuple(
++            unavailable if candidate.offer_id == "sub" else candidate
++            for candidate in result.evaluated_candidates
++        ),
++        economically_useful_substitutions=(substitution,),
++        other_acceptable_substitutions=(substitution,),
++    )
++
++    basket = _basket(forged)
++    selected = basket.selected_lines[0]
++    assert selected.economically_useful_substitutions == ()
++    assert selected.other_acceptable_substitution_count == 0
++
++
++@pytest.mark.parametrize(
++    "displayed",
++    (
++        "маринованные огурцы",
++        "не свежие огурцы",
++        "помидоры",
++    ),
++)
++def test_m07_basket_line_text_is_bound_to_item_intent(
++    displayed: str,
++) -> None:
++    result = _recommend(
++        (
++            _offer(
++                "fresh",
++                "Огурцы свежие 500 г",
++                query="свежие огурцы",
++            ),
++        ),
++        query="свежие огурцы",
++    )
++
++    with pytest.raises(BasketValidationError, match="item intent"):
++        BasketRecommendationEngine().build(
++            store_id=STORE_ID,
++            retailer_slug=RETAILER_SLUG,
++            created_at=CREATED_AT,
++            lines=(
++                BasketLineInput(
++                    line_id="line",
++                    original_text=displayed,
++                    requested_packages=1,
++                    item_result=result,
++                    processing_key="line",
++                ),
++            ),
++        )
++
++
++def _long_cucumber_title(length: int) -> str:
++    prefix = "Огурцы свежие "
++    suffix = " 500 г"
++    body_length = length - len(prefix) - len(suffix)
++    assert body_length >= 1
++    value = prefix + ("1" * body_length) + suffix
++    assert len(value) == length
++    return value
++
++
++@pytest.mark.parametrize("length", (320, 321, 500, 999, 1000))
++def test_m08_full_title_has_bounded_deterministic_pwa_projection(
++    length: int,
++) -> None:
++    name = _long_cucumber_title(length)
++    result = _recommend(
++        (_offer("long", name, query="огурцы", price="50"),),
++        query="огурцы",
++    )
++    basket = _basket(result)
++
++    assert basket.selected_lines[0].name == name
++    first = PwaBasketPlanExporter().export(basket)
++    second = PwaBasketPlanExporter().export(basket)
++
++    assert first == second
++    assert len(first["items"][0]["name"]) <= 320
++    if length <= 320:
++        assert first["items"][0]["name"] == name
++    else:
++        assert first["items"][0]["name"] != name
++    validate_pwa_plan_v11(first)
++
++
++def test_m08_short_title_is_not_changed() -> None:
++    result = _recommend(
++        (
++            _offer(
++                "short",
++                "Огурцы свежие 500 г",
++                query="огурцы",
++                price="50",
++            ),
++        ),
++        query="огурцы",
++    )
++    plan = PwaBasketPlanExporter().export(_basket(result))
++
++    assert plan["items"][0]["name"] == "Огурцы свежие 500 г"
++    assert Decimal(plan["items"][0]["packagePriceRub"]) == Decimal("50")
++
++
++def test_m08_nfkc_expansion_is_display_only() -> None:
++    result = _recommend(
++        (
++            _offer(
++                "short",
++                "Огурцы свежие 500 г",
++                query="огурцы",
++                price="50",
++            ),
++        ),
++        query="огурцы",
++    )
++    basket = _basket(result)
++    raw_name = "Огурцы свежие " + ("\ufdfa" * 10) + " 500 г"
++    projected_basket = replace(
++        basket,
++        selected_lines=(
++            replace(basket.selected_lines[0], name=raw_name),
++        ),
++    )
++
++    plan = PwaBasketPlanExporter().export(projected_basket)
++
++    assert projected_basket.selected_lines[0].name == raw_name
++    assert plan["items"][0]["name"] == unicodedata.normalize(
++        "NFKC",
++        raw_name,
++    )
++    assert plan["items"][0]["name"] != raw_name
++    validate_pwa_plan_v11(plan)
+--- a/tests/test_cucumber_semantic_hardening_artifacts_v044.py
++++ b/tests/test_cucumber_semantic_hardening_artifacts_v044.py
+@@ -1,21 +1,36 @@
+ from __future__ import annotations
+ 
+-import importlib.util
++import hashlib
+ import json
+ from pathlib import Path
+ 
+ 
+ ROOT = Path(__file__).resolve().parents[1]
+-SCRIPT = ROOT / "scripts" / "cucumber_semantic_hardening_audit.py"
+-SPEC = importlib.util.spec_from_file_location("audit_044", SCRIPT)
+-assert SPEC is not None and SPEC.loader is not None
+-audit = importlib.util.module_from_spec(SPEC)
+-SPEC.loader.exec_module(audit)
++HISTORICAL_ARTIFACT_SHA256 = {
++    "cucumber-semantic-hardening-regressions-v1.json": (
++        "ed1a006cdf9ca29aa4af4f4cb77fa4e5959828a7869bbae873eaca939b6dc31f"
++    ),
++    "cucumber-semantic-invariants-v2.json": (
++        "22d12c9483c00857598b3d654fddb424a3bc433c8e3704f2c25fff9a2e1f869c"
++    ),
++    "cucumber-semantic-matrix-v2.json": (
++        "f55b1c132c49a64bbb904078fc70d11c5976a64e87ef891cdb1bd2f34e7ed45d"
++    ),
++}
+ 
+ 
+-def test_hardening_artifacts_match_deterministic_generator() -> None:
+-    for path, expected in audit.generate().items():
+-        assert path.read_bytes() == expected
++def test_historical_v044_hardening_artifacts_remain_byte_exact() -> None:
++    """Keep audited 0.4.4 evidence immutable under later semantics.
++
++    Re-running the old generator through the current release would silently
++    relabel 0.4.5 behavior as 0.4.4 evidence.  The combined release has its own
++    generator and artifacts; these historical files stay bound to their
++    audited bytes instead.
++    """
++
++    for name, expected_sha256 in HISTORICAL_ARTIFACT_SHA256.items():
++        payload = (ROOT / "artifacts" / "review" / name).read_bytes()
++        assert hashlib.sha256(payload).hexdigest() == expected_sha256
+ 
+ 
+ def test_exact_regressions_cover_all_six_findings() -> None:

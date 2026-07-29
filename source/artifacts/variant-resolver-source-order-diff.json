@@ -1,0 +1,134 @@
+{
+  "families": [
+    {
+      "canonicalBoundaryHashes": {
+        "directPromptSha256": "6cb3a5aa724b2cb8aa15884a3f185db3131cfa785253c0e84f0037b9a9da748b",
+        "directSchemaSha256": "f9b03243179c2b24789f0c35a4dbf3c718669c39c386c7ecb642b0774b72722d",
+        "reversePromptSha256": "6cb3a5aa724b2cb8aa15884a3f185db3131cfa785253c0e84f0037b9a9da748b",
+        "reverseSchemaSha256": "f9b03243179c2b24789f0c35a4dbf3c718669c39c386c7ecb642b0774b72722d"
+      },
+      "checks": {
+        "catalogPositionUsedForDecision": false,
+        "outputSchemaByteIdentical": true,
+        "promptByteIdentical": true,
+        "resolutionIdentical": true
+      },
+      "directSourceOrder": [
+        "2101",
+        "2102",
+        "2103"
+      ],
+      "fixtureKey": "milk",
+      "resolutionSha256": {
+        "direct": "d549941eb084a61ffd247a388a9b21ca7726d5dfe4478ef77cabcaea0755cf23",
+        "reverse": "d549941eb084a61ffd247a388a9b21ca7726d5dfe4478ef77cabcaea0755cf23"
+      },
+      "reverseSourceOrder": [
+        "2103",
+        "2102",
+        "2101"
+      ]
+    },
+    {
+      "canonicalBoundaryHashes": {
+        "directPromptSha256": "f8ae05232bbf4f9098b9f604357a703c927e7fdb9b4394288006f74c99a9145f",
+        "directSchemaSha256": "7724633d6ddc57ff6febadb60240d7e9202ef15e95eecda2febf997663b3af0f",
+        "reversePromptSha256": "f8ae05232bbf4f9098b9f604357a703c927e7fdb9b4394288006f74c99a9145f",
+        "reverseSchemaSha256": "7724633d6ddc57ff6febadb60240d7e9202ef15e95eecda2febf997663b3af0f"
+      },
+      "checks": {
+        "catalogPositionUsedForDecision": false,
+        "outputSchemaByteIdentical": true,
+        "promptByteIdentical": true,
+        "resolutionIdentical": true
+      },
+      "directSourceOrder": [
+        "2201",
+        "2202",
+        "2203"
+      ],
+      "fixtureKey": "cucumber",
+      "resolutionSha256": {
+        "direct": "e1c291f31f717d4a8600f1ae98e63e16324d7ad281ee3c3d6bfe62790f7bcfe9",
+        "reverse": "e1c291f31f717d4a8600f1ae98e63e16324d7ad281ee3c3d6bfe62790f7bcfe9"
+      },
+      "reverseSourceOrder": [
+        "2203",
+        "2202",
+        "2201"
+      ]
+    },
+    {
+      "canonicalBoundaryHashes": {
+        "directPromptSha256": "7aa4b58c7f4d282b8eee94ae265d5d658a86c2abf5ce94c3743a50566d84ab90",
+        "directSchemaSha256": "7c9505ee66702af1ae16de23a50c5d32ae1da0bd8ea88eeaa88a11779bfb0d4d",
+        "reversePromptSha256": "7aa4b58c7f4d282b8eee94ae265d5d658a86c2abf5ce94c3743a50566d84ab90",
+        "reverseSchemaSha256": "7c9505ee66702af1ae16de23a50c5d32ae1da0bd8ea88eeaa88a11779bfb0d4d"
+      },
+      "checks": {
+        "catalogPositionUsedForDecision": false,
+        "outputSchemaByteIdentical": true,
+        "promptByteIdentical": true,
+        "resolutionIdentical": true
+      },
+      "directSourceOrder": [
+        "2301",
+        "2302",
+        "2303",
+        "2304"
+      ],
+      "fixtureKey": "coffee",
+      "resolutionSha256": {
+        "direct": "06aad2dfdb573f3e17850bed18d705103e0b062135747ecd95feb63e963f488f",
+        "reverse": "06aad2dfdb573f3e17850bed18d705103e0b062135747ecd95feb63e963f488f"
+      },
+      "reverseSourceOrder": [
+        "2304",
+        "2303",
+        "2302",
+        "2301"
+      ]
+    },
+    {
+      "canonicalBoundaryHashes": {
+        "directPromptSha256": "5085a92c372b88fd6ea9a41a6ed8f69f41d887d3677b679e880cada5ca3fa8b4",
+        "directSchemaSha256": "f6a68764bf1afe04649a4aa3132f62630ce05b0153b11f5e00fe4d0e23b820d3",
+        "reversePromptSha256": "5085a92c372b88fd6ea9a41a6ed8f69f41d887d3677b679e880cada5ca3fa8b4",
+        "reverseSchemaSha256": "f6a68764bf1afe04649a4aa3132f62630ce05b0153b11f5e00fe4d0e23b820d3"
+      },
+      "checks": {
+        "catalogPositionUsedForDecision": false,
+        "outputSchemaByteIdentical": true,
+        "promptByteIdentical": true,
+        "resolutionIdentical": true
+      },
+      "directSourceOrder": [
+        "2401",
+        "2402",
+        "2403",
+        "2404"
+      ],
+      "fixtureKey": "fish",
+      "resolutionSha256": {
+        "direct": "5d95c62e2548fe89e5b07f0db9e4bbdca8c390860a799506d8c1a9687dc189c4",
+        "reverse": "5d95c62e2548fe89e5b07f0db9e4bbdca8c390860a799506d8c1a9687dc189c4"
+      },
+      "reverseSourceOrder": [
+        "2404",
+        "2403",
+        "2402",
+        "2401"
+      ]
+    }
+  ],
+  "fixtureProvenance": {
+    "aiCalls": 0,
+    "basis": "Обезличенные синтетические товары для проверки семантических групп; данные не являются свежим или одновременно полученным каталогом Купера.",
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_variant_fixture",
+    "networkCalls": 0,
+    "subprocessCalls": 0
+  },
+  "promptsStored": false,
+  "providerResponsesStored": false
+}

@@ -1,0 +1,696 @@
+{
+  "allowedCases": [
+    {
+      "blockedBeforeCatalog": false,
+      "caseId": "allowed-01"
+    },
+    {
+      "blockedBeforeCatalog": false,
+      "caseId": "allowed-02"
+    },
+    {
+      "blockedBeforeCatalog": false,
+      "caseId": "allowed-03"
+    },
+    {
+      "blockedBeforeCatalog": false,
+      "caseId": "allowed-04"
+    },
+    {
+      "blockedBeforeCatalog": false,
+      "caseId": "allowed-05"
+    },
+    {
+      "blockedBeforeCatalog": false,
+      "caseId": "allowed-06"
+    },
+    {
+      "blockedBeforeCatalog": false,
+      "caseId": "allowed-07"
+    }
+  ],
+  "blockedCases": [
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-01-01",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-01-02",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-01-03",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-01-04",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-01-05",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-01-06",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-02-01",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-02-02",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-02-03",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-02-04",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-02-05",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-02-06",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-03-01",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-03-02",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-03-03",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-03-04",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-03-05",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-03-06",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-04-01",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-04-02",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-04-03",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-04-04",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-04-05",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-04-06",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-05-01",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-05-02",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-05-03",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-05-04",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-05-05",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-05-06",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-06-01",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-06-02",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-06-03",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-06-04",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-06-05",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-06-06",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-07-01",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-07-02",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-07-03",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-07-04",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-07-05",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-07-06",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-08-01",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-08-02",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-08-03",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-08-04",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-08-05",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-08-06",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-09-01",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-09-02",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-09-03",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-09-04",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-09-05",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-09-06",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-10-01",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-10-02",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-10-03",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-10-04",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-10-05",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-10-06",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-11-01",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-11-02",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-11-03",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-11-04",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-11-05",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-11-06",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-12-01",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-12-02",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-12-03",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-12-04",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-12-05",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    },
+    {
+      "aiCallCount": 0,
+      "apiCallCount": 0,
+      "blockedBeforeCatalog": true,
+      "caseId": "blocked-12-06",
+      "catalogCalls": 0,
+      "providerCalls": 0,
+      "unresolvedReason": "safety_constraint_requires_manual_check"
+    }
+  ],
+  "checks": {
+    "allMedicalCasesBlocked": true,
+    "allOrdinaryCasesAllowed": true
+  },
+  "provenance": {
+    "browserCalls": 0,
+    "catalogNetworkCalls": 0,
+    "cdpCalls": 0,
+    "kind": "synthetic_offline_regression",
+    "liveJobs": 0,
+    "networkCalls": 0,
+    "realProviderCalls": 0
+  },
+  "schemaVersion": "foodagent-medical-guard-boundary-v0.3.3"
+}
